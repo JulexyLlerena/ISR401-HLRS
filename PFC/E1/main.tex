@@ -53,6 +53,7 @@
 }
 
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{Z}[1]{>{\hsize=#1\hsize\linewidth=\hsize\raggedright\arraybackslash}X}
 
 % Encabezado y pie de página
 \pagestyle{fancy}
@@ -192,7 +193,7 @@
 Los objetivos de negocio se enfocan en mejorar los resultados de la gestión del establecimiento, especialmente el seguimiento de los pedidos personalizados, la confirmación de las entregas y el control de los abonos y pagos. Para establecer el punto de partida, se levantará una línea base con la propietaria mediante la revisión de los registros disponibles y la información que proporcione durante las actividades de elicitación. Las metas porcentuales indicadas son propuestas iniciales y deberán ser revisadas y acordadas con ella.
 
 {\small
-	\begin{xltabular}{\textwidth}{@{}lYYYY@{}}
+	\begin{xltabular}{\textwidth}{@{}lZ{1}Z{1.35}Z{0.7}Z{0.95}@{}}
 		\caption{Objetivos de negocio medibles.}\label{tab:objetivos}\\
 		\toprule
 		ID & Objetivo de negocio & Indicador y línea base & Meta propuesta & Fuente de verificación \\
@@ -291,7 +292,7 @@ Se identifican cinco roles o grupos que constan en la información recopilada. E
 WhatsApp y las redes sociales se consideran canales de comunicación, no partes interesadas. Las entidades financieras tampoco se incluyen, debido a que no se ha identificado una participación directa de estas en los procesos comprendidos en el alcance de la propuesta.
 
 {\small
-	\begin{xltabular}{\textwidth}{@{}lYYYY@{}}
+	\begin{xltabular}{\textwidth}{@{}lZ{0.75}Z{1.6}Z{1}Z{0.65}@{}}
 		\caption{Partes interesadas identificadas.}\label{tab:interesados}\\
 		\toprule
 		ID & Rol o grupo & Interés & Poder o influencia & Disponibilidad \\
@@ -363,7 +364,7 @@ La Figura~\ref{fig:poder-interes} representa la clasificación preliminar de las
 La Tabla~\ref{tab:estrategia} presenta la estrategia preliminar para recopilar información de cada parte interesada identificada. Las actividades que todavía no se han realizado se consideran planificadas y no constituyen resultados de aplicación.
 
 {\small
-	\begin{xltabular}{\textwidth}{@{}lYYY@{}}
+	\begin{xltabular}{\textwidth}{@{}lZ{0.6}Z{1.55}Z{0.85}@{}}
 		\caption{Estrategia de participación por parte interesada.}\label{tab:estrategia}\\
 		\toprule
 		ID & Cuadrante & Estrategia de participación & Frecuencia y canal \\
@@ -428,7 +429,7 @@ La Tabla~\ref{tab:estrategia} presenta la estrategia preliminar para recopilar i
 	La Tabla~\ref{tab:estrategia} define la estrategia de participación de cada parte interesada según su cuadrante en la matriz.
 	
 	{\small
-		\begin{xltabular}{\textwidth}{@{}lYYY@{}}
+		\begin{xltabular}{\textwidth}{@{}lZ{0.6}Z{1.55}Z{0.85}@{}}
 			\caption{Estrategia de participación por parte interesada.}\label{tab:estrategia}\\
 			\toprule
 			ID & Cuadrante & Estrategia de participación & Frecuencia y canal \\
@@ -486,7 +487,7 @@ La Tabla~\ref{tab:estrategia} presenta la estrategia preliminar para recopilar i
 	
 	{\footnotesize
 		\renewcommand{\arraystretch}{1.2}
-		\begin{xltabular}{\textwidth}{@{}c Y Y Y@{}}
+		\begin{xltabular}{\textwidth}{@{}c Z{0.45} Z{1.5} Z{1.05}@{}}
 			\caption{Ocho perspectivas de contexto y hallazgos de la organización.}\label{tab:perspectivas}\\
 			\toprule
 			\textbf{N.º} &
@@ -559,7 +560,7 @@ La Tabla~\ref{tab:estrategia} presenta la estrategia preliminar para recopilar i
 	La selección de técnicas considera el tipo de información que se necesita obtener y la participación de los roles identificados. La entrevista permitirá profundizar en los procesos y dificultades comunicados por la propietaria. La observación no participante permitirá examinar las actividades del establecimiento sin intervenir en su ejecución. El cuestionario permitirá recopilar las opiniones y expectativas de los clientes. La Tabla~\ref{tab:tecnicas} presenta la selección y su justificación~\cite{pohl2025,ireb2026,pacheco2018elicitation}.
 	
 	{\small
-		\begin{xltabular}{\textwidth}{@{}lYYY@{}}
+		\begin{xltabular}{\textwidth}{@{}lZ{0.6}Z{1.2}Z{1.2}@{}}
 			\caption{Técnicas de elicitación por parte interesada.}\label{tab:tecnicas}\\
 			\toprule
 			ID & Técnica prevista & Tipo de conocimiento y fuente & Justificación \\
@@ -606,7 +607,7 @@ La Tabla~\ref{tab:estrategia} presenta la estrategia preliminar para recopilar i
 	El cronograma de la Tabla~\ref{tab:sesiones} distingue la actividad realizada de las actividades planificadas. El primer contacto con la propietaria se realizó el 20/11/2026 y tuvo una duración de 12 minutos. Las demás sesiones se plantearon para recopilar información complementaria y deberán coordinarse y confirmarse con los participantes antes de su aplicación. Su ejecución dependerá de la disponibilidad de la organización.
 	
 	{\small
-		\begin{xltabular}{\textwidth}{@{}lllYY@{}}
+		\begin{xltabular}{\textwidth}{@{}lZ{0.9}lZ{1.15}Z{0.95}@{}}
 			\caption{Cronograma de sesiones de elicitación.}\label{tab:sesiones}\\
 			\toprule
 			Sesión & Fecha prevista o realizada & Duración & Participantes & Técnica e instrumento \\
@@ -669,7 +670,7 @@ La Tabla~\ref{tab:estrategia} presenta la estrategia preliminar para recopilar i
 	La Tabla~\ref{tab:trazabilidad} relaciona cada objetivo de negocio con las partes interesadas, las técnicas y los instrumentos correspondientes, de acuerdo con las Tablas~\ref{tab:tecnicas} y~\ref{tab:sesiones}.
 	
 	{\small
-		\begin{xltabular}{\textwidth}{@{}lYYY@{}}
+		\begin{xltabular}{\textwidth}{@{}lZ{1.15}Z{1.05}Z{0.8}@{}}
 			\caption{Trazabilidad entre objetivos, partes interesadas, técnicas e instrumentos.}\label{tab:trazabilidad}\\
 			\toprule
 			Objetivo & Partes interesadas & Técnica & Instrumento \\
@@ -759,7 +760,7 @@ La Tabla~\ref{tab:estrategia} presenta la estrategia preliminar para recopilar i
 	Los roles y responsabilidades de los integrantes se detallan en la Tabla~\ref{tab:roles}.
 	
 	{\small
-		\begin{xltabular}{\textwidth}{@{}lYY@{}}
+		\begin{xltabular}{\textwidth}{@{}Z{0.75}Z{0.7}Z{1.55}@{}}
 			\caption{Roles y responsabilidades del equipo.}\label{tab:roles}\\
 			\toprule
 			Integrante & Rol & Responsabilidades \\
@@ -785,7 +786,7 @@ La Tabla~\ref{tab:estrategia} presenta la estrategia preliminar para recopilar i
 	La Tabla~\ref{tab:cronograma} presenta las actividades, productos y responsables del PFC hasta la semana 17. La planificación podrá ajustarse de acuerdo con las indicaciones del docente, la disponibilidad de la organización y el avance del equipo.
 	
 	{\small
-		\begin{xltabular}{\textwidth}{@{}lYYY@{}}
+		\begin{xltabular}{\textwidth}{@{}cZ{1.2}Z{1.2}Z{0.6}@{}}
 			\caption{Cronograma preliminar del PFC hasta la semana 17.}\label{tab:cronograma}\\
 			\toprule
 			Semana & Actividad & Producto & Responsable \\
@@ -822,7 +823,7 @@ La Tabla~\ref{tab:estrategia} presenta la estrategia preliminar para recopilar i
 	
 	{\renewcommand{\arraystretch}{1.3}
 		\setlength{\tabcolsep}{5pt}
-		\begin{xltabular}{\textwidth}{|X|l|l|l|X|}
+		\begin{xltabular}{\textwidth}{|Z{1.35}|l|l|Z{0.8}|Z{0.85}|}
 			\caption{Plan de comunicación con la organización}\label{tab:comunicacion}\\
 			\hline
 			\textbf{Información} & \textbf{Destinatario} & \textbf{Canal} & \textbf{Frecuencia} & \textbf{Responsable} \\
@@ -856,7 +857,7 @@ La Tabla~\ref{tab:estrategia} presenta la estrategia preliminar para recopilar i
 	La probabilidad y el impacto se valoran cualitativamente como bajos, medios o altos, con el propósito de establecer medidas preventivas y acciones de respuesta.
 	
 	{\small
-		\begin{xltabular}{\textwidth}{@{}lYcccYY@{}}
+		\begin{xltabular}{\textwidth}{@{}lZ{1}cccZ{1}l@{}}
 			\caption{Registro de riesgos del PFC.}\label{tab:riesgos}\\
 			\toprule
 			ID & Riesgo & Prob. & Impacto & Nivel & Respuesta & Responsable \\
@@ -894,7 +895,6 @@ La Tabla~\ref{tab:estrategia} presenta la estrategia preliminar para recopilar i
 			Grupo HLRS \\
 		\end{xltabular}
 	}
-	
 	
 	
     \section{Análisis crítico}
