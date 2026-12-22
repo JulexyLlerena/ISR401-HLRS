@@ -277,43 +277,132 @@ Los objetivos de negocio se enfocan en mejorar los resultados de la gestión del
 		\item \textbf{Validación:} las funcionalidades y sus prioridades deberán revisarse con la propietaria y los demás participantes del proyecto.
 	\end{itemize}
 	
-	% 4. Partes interesadas
+
+% 4. Partes interesadas
+
+\section{Partes interesadas}
+
+\subsection{Identificación}
+
+Las partes interesadas se identifican como roles y grupos de personas que tienen interés en las actividades del establecimiento o que pueden verse afectados por el sistema propuesto. La identificación inicial se basa en la información disponible sobre Pauly Creative's Craft y en el primer contacto realizado con la propietaria.
+
+Se identifican cinco roles o grupos que constan en la información recopilada. Esta identificación es preliminar y deberá ampliarse mediante las actividades de elicitación para completar el mínimo de ocho partes interesadas solicitado en la actividad. No se incorporan roles sin evidencia de su participación o relación con los procesos del establecimiento.
+
+WhatsApp y las redes sociales se consideran canales de comunicación, no partes interesadas. Las entidades financieras tampoco se incluyen, debido a que no se ha identificado una participación directa de estas en los procesos comprendidos en el alcance de la propuesta.
+
+{\small
+	\begin{xltabular}{\textwidth}{@{}lYYYY@{}}
+		\caption{Partes interesadas identificadas.}\label{tab:interesados}\\
+		\toprule
+		ID & Rol o grupo & Interés & Poder o influencia & Disponibilidad \\
+		\midrule
+		\endfirsthead
+		\toprule
+		ID & Rol o grupo & Interés & Poder o influencia & Disponibilidad \\
+		\midrule
+		\endhead
+		\bottomrule
+		\endfoot
+		
+		PI-01 &
+		Propietaria y única usuaria &
+		Gestionar los pedidos personalizados, controlar los abonos y las entregas, y consultar la información comercial del establecimiento. &
+		Alto. Toma las decisiones operativas y será responsable de validar los requisitos del sistema. &
+		Alta, sujeta a la carga de trabajo y a la coordinación previa de las sesiones. \\
+		
+		PI-02 &
+		Clientes frecuentes &
+		Recibir los pedidos conforme a lo solicitado, conocer las condiciones de compra y mantener claridad sobre los abonos realizados. &
+		Bajo. No operan el sistema ni toman decisiones sobre sus requisitos. &
+		Media. Su participación se plantea mediante un cuestionario digital. \\
+		
+		PI-03 &
+		Clientes de una sola vez &
+		Recibir atención adecuada, información clara sobre sus compras y sus productos o encargos. &
+		Bajo. Su participación se relaciona con la experiencia de compra. &
+		Baja. Su participación se plantea mediante un cuestionario digital. \\
+		
+		PI-04 &
+		Personal de entrega o cooperativa de encomiendas &
+		Recibir información correcta sobre el destino de los pedidos y facilitar su entrega al destinatario correspondiente. &
+		Bajo. Participa en la distribución física, sin intervenir en las decisiones del sistema. &
+		Baja. La información sobre este rol se obtendrá inicialmente mediante la propietaria. \\
+		
+		PI-05 &
+		Familiar colaborador &
+		Apoyar puntualmente en la elaboración artesanal cuando aumenta la carga de trabajo. &
+		Bajo. No se ha identificado que utilice el sistema ni que tome decisiones administrativas. &
+		Media. La información sobre su participación se consultará con la propietaria. \\
+		
+	\end{xltabular}
+}
+
+\subsection{Matriz poder--interés}
+
+\begin{figure}[!htbp]
+	\centering
+	\figuraopcional{matriz_poder_interes.png}{0.85\textwidth}{Exportar la matriz poder--interés desde modelos/}
+	\caption{Matriz poder--interés de las partes interesadas.}
+	\label{fig:poder-interes}
+\end{figure}
+
+La Figura~\ref{fig:poder-interes} representa la clasificación preliminar de las partes interesadas identificadas, de acuerdo con su nivel de poder o influencia y su interés en los resultados del sistema:
+
+\begin{itemize}
+	\item \textbf{Gestionar de cerca (alto poder y alto interés):} se ubica a la propietaria (PI-01), porque será la única usuaria operativa de la aplicación, conoce los procesos del establecimiento y tendrá la responsabilidad de validar los requisitos.
 	
-	\section{Partes interesadas}
+	\item \textbf{Mantener satisfechos (alto poder y bajo interés):} no se identifican roles en este cuadrante con la información disponible.
 	
+	\item \textbf{Mantener informados (bajo poder y alto interés):} se ubica a los clientes frecuentes (PI-02), debido a su interés en recibir los pedidos conforme a lo solicitado y conocer las condiciones relacionadas con sus compras.
 	
-	\subsection{Identificación}
-	
-	Se identifican cinco partes interesadas, expresadas como roles y no como nombres (Tabla~\ref{tab:interesados}). La identificación considera a las personas y grupos que tienen interés en el funcionamiento del establecimiento o que pueden verse afectados por el sistema propuesto. De acuerdo con la norma ISO/IEC/IEEE 29148:2018~\cite{iso29148}, es necesario identificar a las partes interesadas y establecer los límites del sistema antes de definir sus requisitos.
-	
-	Los canales de comunicación, como WhatsApp y las redes sociales, no se consideran partes interesadas, debido a que son medios utilizados para intercambiar información. De igual manera, las entidades financieras o bancarias no se incluyen como partes interesadas, puesto que no participan directamente en los procesos contemplados en el alcance de esta propuesta.
-	
-	{\small
-		\begin{xltabular}{\textwidth}{@{}lYYYY@{}}
-			\caption{Partes interesadas, interés, influencia y disponibilidad.}\label{tab:interesados}\\
-			\toprule
-			ID & Rol & Interés & Poder o influencia & Disponibilidad \\
-			\midrule
-			\endfirsthead
-			\toprule
-			ID & Rol & Interés & Poder o influencia & Disponibilidad \\
-			\midrule
-			\endhead
-			\bottomrule
-			\endfoot
-			
-			PI-01 & Propietaria y única usuaria & Gestionar los pedidos personalizados, controlar los abonos y las entregas, y consultar la información comercial del establecimiento. & Alto (toma las decisiones operativas y valida los requisitos del sistema). & Alta (reuniones semanales, sesión de observación y entrevistas pactadas; limitada en temporada alta). \\
-			
-			PI-02 & Clientes frecuentes & Recibir sus pedidos personalizados conforme a lo solicitado, conocer las condiciones de compra y mantener claridad sobre los abonos realizados. & Bajo (no operan el sistema ni deciden sobre sus requisitos; su opinión influye en la reputación del negocio). & Media (participación indirecta mediante cuestionario enviado por WhatsApp). \\
-			
-			PI-03 & Clientes de una sola vez & Obtener atención adecuada, información clara sobre sus compras y entrega puntual de los productos o encargos. & Bajo (su impacto sobre las decisiones administrativas o del sistema es puntual). & Baja (participación indirecta mediante cuestionario digital). \\
-			
-			PI-04 & Personal de entrega / Cooperativa de encomiendas & Recibir información correcta sobre el destino de los pedidos y facilitar su entrega al destinatario correspondiente. & Bajo (participa en la distribución física sin intervenir en la gestión interna ni en las decisiones del sistema). & Baja (información obtenida mediante consulta con la propietaria y observación del proceso de entrega). \\
-			
-			PI-05 & Familiar colaborador & Apoyar puntualmente en la elaboración artesanal cuando aumenta la carga de trabajo, sin asumir tareas administrativas. & Bajo (no utiliza el sistema ni define reglas comerciales). & Media (rol documentado mediante entrevista a la propietaria). \\
-			
-		\end{xltabular}
-	}
+	\item \textbf{Monitorear (bajo poder y bajo interés):} se ubica a los clientes de una sola vez (PI-03), al personal de entrega o cooperativa de encomiendas (PI-04) y al familiar colaborador (PI-05). Su participación en el sistema sería indirecta y no se ha identificado que intervengan en las decisiones de la aplicación.
+\end{itemize}
+
+\subsection{Estrategia de participación}
+
+La Tabla~\ref{tab:estrategia} presenta la estrategia preliminar para recopilar información de cada parte interesada identificada. Las actividades que todavía no se han realizado se consideran planificadas y no constituyen resultados de aplicación.
+
+{\small
+	\begin{xltabular}{\textwidth}{@{}lYYY@{}}
+		\caption{Estrategia de participación por parte interesada.}\label{tab:estrategia}\\
+		\toprule
+		ID & Cuadrante & Estrategia de participación & Frecuencia y canal \\
+		\midrule
+		\endfirsthead
+		\toprule
+		ID & Cuadrante & Estrategia de participación & Frecuencia y canal \\
+		\midrule
+		\endhead
+		\bottomrule
+		\endfoot
+		
+		PI-01 &
+		Gestionar de cerca &
+		Participación directa mediante entrevista, observación no participante y revisión de los hallazgos relacionados con la gestión del establecimiento. &
+		Sesiones coordinadas previamente y comunicación por WhatsApp. \\
+		
+		PI-02 &
+		Mantener informados &
+		Recopilar información sobre hábitos de compra, experiencia con los pedidos y expectativas de atención mediante cuestionario. &
+		Aplicación planificada del cuestionario digital. \\
+		
+		PI-03 &
+		Monitorear &
+		Recopilar información sobre la experiencia de compra y las necesidades de los clientes mediante cuestionario. &
+		Aplicación planificada del cuestionario digital. \\
+		
+		PI-04 &
+		Monitorear &
+		Consultar a la propietaria sobre la coordinación, los datos necesarios y la confirmación de las entregas. &
+		Durante la entrevista y la observación planificadas. \\
+		
+		PI-05 &
+		Monitorear &
+		Consultar a la propietaria sobre el apoyo ocasional en la elaboración artesanal y las responsabilidades relacionadas. &
+		Durante la entrevista planificada con la propietaria. \\
+		
+	\end{xltabular}
+}
 	
 	
 	\subsection{Matriz poder--interés}
