@@ -1,0 +1,148 @@
+% Guion de entrevista 2: cliente frecuente
+% Proyecto Artifex - Pauly Creative's Craft
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[a4paper,top=2.4cm,bottom=2.3cm,left=2.3cm,right=2.3cm,headheight=14pt,headsep=0.4cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[most]{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+
+% Colores institucionales
+\definecolor{uteqverde}{HTML}{2C5F2D}
+\definecolor{uteqazul}{HTML}{1E4D8B}
+\definecolor{uteqoro}{HTML}{D4A017}
+\definecolor{rowgray}{HTML}{F2F4F2}
+
+% Encabezado y pie
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\scriptsize\color{uteqverde} ISR-401 Ingeniería de Requerimientos $\cdot$ Guion de entrevista $\cdot$ Cliente frecuente}
+\fancyfoot[R]{\scriptsize\color{uteqverde} Página \thepage\ de \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\renewcommand{\footrule}{{\color{uteqoro}\hrule width\headwidth height\footrulewidth \vskip\footruleskip}}
+
+% Estilo de sección
+\newcommand{\seccion}[1]{%
+    \par\vspace{7pt}%
+    \noindent{\color{uteqverde}\large\bfseries #1}\par%
+    \vspace{-3pt}{\color{uteqoro}\rule{\linewidth}{1pt}}\par\vspace{-4pt}%
+}
+
+% Etiqueta destacada
+\newcommand{\etiqueta}[1]{\textcolor{uteqverde}{\bfseries #1}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\setlist[enumerate,1]{
+    label=\textcolor{uteqverde}{\bfseries\arabic*.},
+    itemsep=5pt,
+    topsep=4pt,
+    leftmargin=22pt
+}
+
+\setlist[itemize,1]{
+    label=\textcolor{uteqoro}{\textbullet},
+    itemsep=1pt,
+    topsep=2pt,
+    leftmargin=16pt
+}
+
+\begin{document}
+
+    \begin{center}
+        {\small\color{uteqazul}\bfseries FACULTAD DE CIENCIAS DE LA COMPUTACIÓN $\cdot$ CARRERA DE SOFTWARE}\\[6pt]
+        {\LARGE\color{uteqverde}\bfseries GUION DE ENTREVISTA}\\[3pt]
+        {\normalsize Proyecto Fin de Curso $\cdot$ Ingeniería de Requerimientos (ISR-401)}
+    \end{center}
+
+    \seccion{ENTREVISTA 2. Cliente frecuente}
+
+    \begin{tcolorbox}[
+        enhanced,
+        colback=rowgray,
+        colframe=uteqverde,
+        boxrule=0.6pt,
+        arc=1.5mm,
+        left=4pt,
+        right=4pt,
+        top=3pt,
+        bottom=3pt
+    ]
+        \small
+        \etiqueta{Objetivo:} Conocer las experiencias de los clientes frecuentes de Pauly Creative's Craft al adquirir productos y realizar pedidos personalizados, identificando sus necesidades, dificultades y expectativas respecto a la atención, comunicación, pagos, seguimiento y entrega de sus compras.
+    \end{tcolorbox}
+
+    \etiqueta{Apertura:} Para comenzar, ¿podría contarnos cómo conoció Pauly Creative's Craft y qué lo ha motivado a seguir comprando en el establecimiento?
+
+    \begin{itemize}
+        \item ¿Desde hace cuánto tiempo conoce el negocio?
+        \item ¿Qué tipo de productos suele adquirir?
+    \end{itemize}
+
+    \begin{enumerate}
+
+        \item \textbf{¿Cómo suele ser su experiencia cuando realiza una compra en el establecimiento?}
+        \begin{itemize}
+            \item ¿Por qué medios suele comunicarse para consultar o realizar una compra?
+            \item ¿Qué aspectos considera importantes durante la atención?
+        \end{itemize}
+
+        \item \textbf{¿Cómo fue su experiencia con el último pedido personalizado que realizó?}
+        \begin{itemize}
+            \item ¿Cómo explicó las características que necesitaba para su producto?
+            \item ¿Tuvo alguna dificultad para acordar detalles como colores, diseños o materiales?
+        \end{itemize}
+
+        \item \textbf{¿Cómo fue el proceso para conocer el precio y realizar el pago de su pedido?}
+        \begin{itemize}
+            \item ¿Le explicaron claramente el precio total y las condiciones de pago?
+            \item ¿Tuvo alguna dificultad para conocer cuánto había abonado o cuánto le faltaba por cancelar?
+        \end{itemize}
+
+        \item \textbf{¿Cómo recibe información sobre el avance de sus pedidos personalizados?}
+        \begin{itemize}
+            \item ¿Ha tenido que consultar varias veces para conocer el estado de su pedido?
+            \item ¿Qué información le gustaría recibir durante el proceso?
+        \end{itemize}
+
+        \item \textbf{¿Cómo ha sido el cumplimiento de las fechas de entrega acordadas?}
+        \begin{itemize}
+            \item ¿Recuerda alguna ocasión en la que su pedido se haya retrasado?
+            \item ¿Cómo le informaron sobre algún cambio en la fecha de entrega?
+        \end{itemize}
+
+        \item \textbf{¿Cómo ha sido su experiencia al recibir los productos que ha solicitado?}
+        \begin{itemize}
+            \item ¿Los productos han cumplido con las características que acordó?
+            \item ¿Ha tenido algún inconveniente con el producto recibido?
+        \end{itemize}
+
+        \item \textbf{¿Qué dificultades ha experimentado durante sus compras o pedidos en el establecimiento?}
+        \begin{itemize}
+            \item ¿Ha tenido problemas para recordar los detalles acordados de un pedido o consultar información anterior?
+            \item ¿Qué situación considera que debería mejorar?
+        \end{itemize}
+
+        \item \textbf{¿Qué cambios o mejoras le gustaría que tuviera el servicio que ofrece el establecimiento?}
+        \begin{itemize}
+            \item ¿Qué aspecto considera más importante mejorar en la atención, comunicación o seguimiento de sus pedidos?
+            \item ¿Qué aspectos del servicio actual considera que deberían mantenerse?
+        \end{itemize}
+
+    \end{enumerate}
+
+    \etiqueta{Cierre:} ¿Hay alguna otra experiencia, dificultad o sugerencia relacionada con sus compras o pedidos que le gustaría compartir?
+
+    Muchas gracias por su tiempo y por compartir su experiencia con nosotros. Sus respuestas serán de gran ayuda para comprender las necesidades de los clientes y establecer los requisitos de la propuesta de sistema.
+
+\end{document}
