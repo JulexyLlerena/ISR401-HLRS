@@ -186,43 +186,46 @@
 	
 	El sistema estará dirigido a la propietaria del establecimiento como única usuaria. Los clientes no tendrán acceso al sistema, pero participarán proporcionando información durante el levantamiento de requisitos.
 	
-	\subsection{Objetivos de negocio}
-	
-	Los objetivos de negocio se presentan en la Tabla~\ref{tab:objetivos}. Las metas propuestas son valores iniciales que servirán como referencia para el diseño del sistema y deberán revisarse con la responsable del establecimiento antes de establecerse como metas definitivas.
-	
-	{\small
-		\begin{xltabular}{\textwidth}{@{}lYYYY@{}}
-			\caption{Objetivos de negocio medibles.}\label{tab:objetivos}\\
-			\toprule
-			ID & Objetivo & Indicador & Meta propuesta & Fuente de verificación \\
-			\midrule
-			\endfirsthead
-			\toprule
-			ID & Objetivo & Indicador & Meta propuesta & Fuente de verificación \\
-			\midrule
-			\endhead
-			\bottomrule
-			\endfoot
-			
-			OBJ-01 &
-			Reunir en el sistema la información de clientes y productos terminados. &
-			Porcentaje de registros gestionados mediante el sistema. &
-			Al menos 90\% de los registros considerados dentro del alcance. &
-			Pruebas funcionales y revisión de registros. \\
-			
-			OBJ-02 &
-			Facilitar el registro y seguimiento de los pedidos personalizados desde que se reciben hasta que se entregan. &
-			Porcentaje de pedidos personalizados con estado actualizado y consultable. &
-			Al menos 90\% de los pedidos registrados con seguimiento. &
-			Pruebas de gestión de pedidos. \\
-			
-			OBJ-03 &
-			Organizar la información de ventas, pagos, abonos y entregas para facilitar su consulta. &
-			Porcentaje de operaciones registradas y consultables. &
-			Al menos 90\% de las operaciones incluidas en el sistema. &
-			Pruebas funcionales y reportes generados. \\
-		\end{xltabular}
-	}
+
+\subsection{Objetivos de negocio}
+
+Los objetivos de negocio se enfocan en mejorar los resultados de la gestión del establecimiento, especialmente el seguimiento de los pedidos personalizados, la confirmación de las entregas y el control de los abonos y pagos. Para establecer el punto de partida, se levantará una línea base con la propietaria mediante la revisión de los registros disponibles y la información que proporcione durante las actividades de elicitación. Las metas porcentuales indicadas son propuestas iniciales y deberán ser revisadas y acordadas con ella.
+
+{\small
+	\begin{xltabular}{\textwidth}{@{}lYYYY@{}}
+		\caption{Objetivos de negocio medibles.}\label{tab:objetivos}\\
+		\toprule
+		ID & Objetivo de negocio & Indicador y línea base & Meta propuesta & Fuente de verificación \\
+		\midrule
+		\endfirsthead
+		\toprule
+		ID & Objetivo de negocio & Indicador y línea base & Meta propuesta & Fuente de verificación \\
+		\midrule
+		\endhead
+		\bottomrule
+		\endfoot
+		
+		OBJ-01 &
+		Reducir el tiempo que la propietaria necesita para localizar la información de un pedido personalizado. &
+		Tiempo promedio, en minutos, requerido para localizar la información de un pedido. La línea base se medirá con la propietaria antes de establecer la meta definitiva. &
+		Reducir al menos un 30\% el tiempo promedio respecto de la línea base medida. &
+		Registro de medición inicial y pruebas de consulta de pedidos. \\
+		
+		OBJ-02 &
+		Disminuir los pedidos personalizados cuyo estado o fecha prevista de entrega no puedan confirmarse oportunamente. &
+		Porcentaje de pedidos revisados cuyo estado o fecha prevista de entrega no puede confirmarse. La línea base se determinará con la información disponible y la propietaria. &
+		Reducir al menos un 50\% los casos identificados respecto de la línea base. &
+		Revisión de registros disponibles y pruebas de seguimiento de pedidos. \\
+		
+		OBJ-03 &
+		Disminuir las inconsistencias en la información de abonos, pagos y saldos pendientes de los pedidos. &
+		Porcentaje de pedidos revisados que presentan diferencias o información incompleta sobre abonos, pagos o saldos. La línea base se medirá con la propietaria. &
+		Reducir al menos un 50\% las inconsistencias respecto de la línea base. &
+		Revisión de registros de pagos y pruebas de consulta de saldos. \\
+		
+	\end{xltabular}
+}
+
 	
 	\subsection{Alcance}
 	
