@@ -27,6 +27,8 @@ Esta primera entrega establece la visión y el alcance del sistema, la identific
 
 El documento principal se encuentra desarrollado en LaTeX y permite generar una versión PDF mediante los compiladores correspondientes.
 
+> **Cambios realizados:** se encuentran en este [README de cambios](https://github.com/JulexyLlerena/ISR401-HLRS/blob/main/PFC/E1/README.md).
+
 ## 2. Estructura del proyecto
 
 La organización de los archivos es la siguiente:
@@ -57,7 +59,11 @@ PFC/
     ├── instrumentos/
     │   ├── Cuestionario.pdf
     │   ├── Guia_observacion.pdf
-    │   └── Guion_Entrevista.pdf
+    │   ├── Guia_observacion.tex
+    │   ├── Guion_Entrevista.pdf
+    │   ├── Guion_Entrevista.tex
+    │   ├── guion_entrevista_clientes.pdf
+    │   └── guion_entrevista_clientes.tex
     │
     ├── modelos/
     │   ├── diagrama-contexto.drawio
@@ -79,7 +85,7 @@ PFC/
 | `etica/` | Contiene los modelos de consentimiento informado para clientes y propietario, tanto en formato PDF como en LaTeX. |
 | `evidencias/` | Almacena los documentos y registros que respaldan el desarrollo del proyecto, incluyendo cartas, registros de contacto y evidencias del uso de herramientas de inteligencia artificial. También contiene el manifiesto de evidencias. |
 | `figuras/` | Contiene los recursos gráficos utilizados en el documento, como la matriz poder-interés y el diagrama de contexto en formato PNG. |
-| `instrumentos/` | Contiene los instrumentos preparados para las actividades de elicitación: cuestionario, guía de observación y guion de entrevista. |
+| `instrumentos/` | Contiene los instrumentos preparados para las actividades de elicitación: cuestionario, guía de observación y guiones de entrevista a la propietaria y a clientes. |
 | `modelos/` | Contiene los archivos editables de los diagramas elaborados en Draw.io. |
 
 ## 3. Requisitos y dependencias
