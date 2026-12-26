@@ -1037,30 +1037,30 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 
 	\section{Análisis de requisitos}
 
-\subsection{Conflictos y resolución}
-
-La Tabla~\ref{tab:conflictos} documenta los conflictos detectados entre las necesidades, las restricciones y el alcance, junto con las resoluciones validadas con la propietaria.
-
-{\small
-	\begin{xltabular}{\textwidth}{@{}lZ{1}Z{0.75}Z{1.25}@{}}
-		\caption{Conflictos y resolución.}\label{tab:conflictos}\\
-		\toprule
-		ID & Conflicto & Alternativas & Resolución \\
-		\midrule
-		\endfirsthead
-		\toprule
-		ID & Conflicto & Alternativas & Resolución \\
-		\midrule
-		\endhead
-		\bottomrule
-		\endfoot
-		CF-01 & Los clientes desean consultar el estado y el saldo por sí mismos (PC04--PC06, ENC-P10), pero la propietaria quiere ser la única persona con acceso (PC01). & Crear un portal de clientes o enviar mensajes desde la propietaria. & Se mantiene un único acceso (RF-01). La información llega al cliente mediante resúmenes, constancias y avisos (RF-04, RF-13, RF-14), con lo que se respetan la privacidad y el alcance. \\
-		CF-02 & Los clientes piden confirmaciones, fotos y avisos frecuentes (PC02, PC06), pero la propietaria trabaja sola y necesita pasos sencillos (PC01). & Enviar los avisos automáticamente o generar el texto para un envío manual. & El sistema genera el texto en una sola acción (RF-14). El envío automático queda excluido porque requiere integrar un servicio externo de mensajería. \\
-		CF-03 & La propietaria desea controlar el material disponible (PC01), pero el inventario de insumos está excluido del alcance. & Ampliar el alcance o registrar únicamente el gasto. & Se registra solo el gasto por pedido (RF-21). Se acordó con la propietaria dejar el inventario de insumos para una versión futura. \\
-		CF-04 & Los clientes cambian el pedido después de acordarlo (PC02, PC03, PC06), mientras que la elaboración inicia con un precio y un anticipo definidos (PC01). & Impedir los cambios o permitirlos de forma controlada. & Se permiten los cambios antes de la entrega, con historial y saldo recalculado (RF-05, RF-06), además de un nuevo resumen para su aprobación (RF-04). \\
-	\end{xltabular}
-}
-
+    \subsection{Conflictos y resolución}
+    
+    La Tabla~\ref{tab:conflictos} documenta los conflictos detectados entre las necesidades, las restricciones y el alcance, junto con las resoluciones validadas con la propietaria.
+    
+    {\small
+    	\begin{xltabular}{\textwidth}{@{}lZ{1}Z{0.75}Z{1.25}@{}}
+    		\caption{Conflictos y resolución.}\label{tab:conflictos}\\
+    		\toprule
+    		ID & Conflicto & Alternativas & Resolución \\
+    		\midrule
+    		\endfirsthead
+    		\toprule
+    		ID & Conflicto & Alternativas & Resolución \\
+    		\midrule
+    		\endhead
+    		\bottomrule
+    		\endfoot
+    		CF-01 & Los clientes desean consultar el estado y el saldo por sí mismos (PC04--PC06, ENC-P10), pero la propietaria quiere ser la única persona con acceso (PC01). & Crear un portal de clientes o enviar mensajes desde la propietaria. & Se mantiene un único acceso (RF-01). La información llega al cliente mediante resúmenes, constancias y avisos (RF-04, RF-13, RF-14), con lo que se respetan la privacidad y el alcance. \\
+    		CF-02 & Los clientes piden confirmaciones, fotos y avisos frecuentes (PC02, PC06), pero la propietaria trabaja sola y necesita pasos sencillos (PC01). & Enviar los avisos automáticamente o generar el texto para un envío manual. & El sistema genera el texto en una sola acción (RF-14). El envío automático queda excluido porque requiere integrar un servicio externo de mensajería. \\
+    		CF-03 & La propietaria desea controlar el material disponible (PC01), pero el inventario de insumos está excluido del alcance. & Ampliar el alcance o registrar únicamente el gasto. & Se registra solo el gasto por pedido (RF-21). Se acordó con la propietaria dejar el inventario de insumos para una versión futura. \\
+    		CF-04 & Los clientes cambian el pedido después de acordarlo (PC02, PC03, PC06), mientras que la elaboración inicia con un precio y un anticipo definidos (PC01). & Impedir los cambios o permitirlos de forma controlada. & Se permiten los cambios antes de la entrega, con historial y saldo recalculado (RF-05, RF-06), además de un nuevo resumen para su aprobación (RF-04). \\
+    	\end{xltabular}
+    }
+    
 	\subsection{Dependencias}
 
 	La Tabla~\ref{tab:dependencias} indica los requisitos que necesitan que otros estén disponibles. RF-01 es una condición de acceso para todos.
@@ -1094,33 +1094,60 @@ La Tabla~\ref{tab:conflictos} documenta los conflictos detectados entre las nece
 	}
 	
 
-\subsection{Completitud}
+    \subsection{Completitud}
+    
+    La Tabla~\ref{tab:completitud} contrasta los objetivos de negocio y los módulos del alcance con los requisitos.
+    
+    \begin{table}[H]
+    	\centering
+    	\caption{Cobertura de objetivos y módulos.}\label{tab:completitud}
+    	\small
+    	\begin{tabularx}{\textwidth}{@{}YY@{}}
+    		\toprule
+    		Objetivo o módulo & Requisitos \\
+    		\midrule
+    		OBJ-01: seguimiento de pedidos & RF-07, RF-08, RF-14, RF-15 \\
+    		OBJ-02: tiempo de consulta & RF-08, RF-09, RF-10 \\
+    		OBJ-03: anticipos y saldos & RF-06, RF-11, RF-12, RF-13 \\
+    		Usuarios y clientes & RF-01, RF-02 \\
+    		Productos y ventas & RF-17, RF-18, RF-19 \\		
+    		Pedidos personalizados & RF-03, RF-04, RF-05, RF-10 \\
+    		Entregas y reportes & RF-16, RF-20, RF-21 \\
+    		\bottomrule
+    	\end{tabularx}
+    \end{table}
 
-La Tabla~\ref{tab:completitud} contrasta los objetivos de negocio y los módulos del alcance con los requisitos.
-
-\begin{table}[H]
-	\centering
-	\caption{Cobertura de objetivos y módulos.}\label{tab:completitud}
-	\small
-	\begin{tabularx}{\textwidth}{@{}YY@{}}
-		\toprule
-		Objetivo o módulo & Requisitos \\
-		\midrule
-		OBJ-01: seguimiento de pedidos & RF-07, RF-08, RF-14, RF-15 \\
-		OBJ-02: tiempo de consulta & RF-08, RF-09, RF-10 \\
-		OBJ-03: anticipos y saldos & RF-06, RF-11, RF-12, RF-13 \\
-		Usuarios y clientes & RF-01, RF-02 \\
-		Productos y ventas & RF-17, RF-18, RF-19 \\		
-		Pedidos personalizados & RF-03, RF-04, RF-05, RF-10 \\
-		Entregas y reportes & RF-16, RF-20, RF-21 \\
-		\bottomrule
-	\end{tabularx}
-\end{table}
-
-Todos los objetivos y módulos cuentan con al menos un requisito. Sin embargo, la especificación todavía no está completa, pues falta realizar la observación no participante. Además, no se ha definido la política de devolución del anticipo ante una cancelación ni la fecha límite para recibir pedidos en temporada alta (PC02). Finalmente, los requisitos no funcionales de usabilidad, privacidad y seguridad (PC01, ENC-P12) deben especificarse con criterios medibles.
+    Todos los objetivos y módulos cuentan con al menos un requisito. Sin embargo, la especificación todavía no está completa, pues falta realizar la observación no participante. Además, no se ha definido la política de devolución del anticipo ante una cancelación ni la fecha límite para recibir pedidos en temporada alta (PC02). Finalmente, los requisitos no funcionales de usabilidad, privacidad y seguridad (PC01, ENC-P12) deben especificarse con criterios medibles.
 
 	\section{Priorización MoSCoW}
+    Se aplica la técnica MoSCoW~\cite{clegg1994case}, que clasifica los requisitos en \textit{Must} (imprescindible), \textit{Should} (importante, aunque existe una alternativa temporal), \textit{Could} (deseable) y \textit{Won't} (fuera de esta versión). El riesgo describe la consecuencia de omitir el requisito o la dificultad de implementarlo. La Tabla~\ref{tab:moscow} justifica la prioridad de los 21 requisitos. Las prioridades fueron validadas con la propietaria.
 
+	{\footnotesize
+		\renewcommand{\arraystretch}{1.2}
+		\begin{xltabular}{\textwidth}{@{}llZ{1}Z{1}@{}}
+			\caption{Priorización MoSCoW.}\label{tab:moscow}\\
+			\toprule
+			ID & Categoría & Valor de negocio & Riesgo \\
+			\midrule
+			\endfirsthead
+			\toprule
+			ID & Categoría & Valor de negocio & Riesgo \\
+			\midrule
+			\endhead
+			\bottomrule
+			\endfoot
+			RF-01 & Must & Protege los datos que la propietaria considera privados. & Alto: exposición de datos personales y cifras de dinero. \\
+			RF-02 & Must & Permite asociar los pedidos y avisos a cada cliente. & Alto: sin clientes no se pueden organizar los pedidos. \\
+			RF-03 & Must & Reúne en un solo lugar lo acordado. & Alto: errores de elaboración por detalles perdidos. \\
+			RF-05 & Must & Mantiene vigente la versión del pedido. & Alto: elaboración con datos desactualizados. \\
+			RF-06 & Must & Evita cobros incorrectos. & Alto: reclamos y pérdida de dinero. \\
+			RF-07 & Must & Contribuye a cumplir OBJ-01. & Alto: el avance seguiría sin conocerse. \\
+			RF-08 & Must & Organiza el trabajo de una sola persona. & Alto: entregas olvidadas o tardías. \\
+			RF-11 & Must & Registra el dinero recibido. & Alto: abonos perdidos entre los mensajes. \\
+			RF-12 & Must & Contribuye a cumplir OBJ-03. & Alto: saldos sin cobrar o mal cobrados. \\
+			RF-16 & Must & Cierra el ciclo del pedido. & Medio: no se puede demostrar la entrega. \\
+		\end{xltabular}
+	}
 	
 
 	\section{Casos de uso}
