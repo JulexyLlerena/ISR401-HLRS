@@ -4,7 +4,7 @@
 
 **- \*\*Código del participante:\*\* PC01**
 
-**- \*\*Rol del participante:\*\* Cliente frecuente de Pauly Creative’s Craft.**
+**- \*\*Rol del participante:\*\* Propietaria de Pauly Creative’s Craft.**
 
 **- \*\*Modalidad:\*\* Entrevista semiestructurada.**
 
@@ -12,7 +12,7 @@
 
 **- \*\*Duración aproximada:\*\* \[9:55]**
 
-**- \*\*Consentimiento informado:\*\* Firmado y almacenado como `cnInformado\_Anonimizado\_PC01`.**
+**- \*\*Consentimiento informado:\*\* Firmado y almacenado como `cnInformado\\\_Anonimizado\\\_PC01`.**
 
 
 
