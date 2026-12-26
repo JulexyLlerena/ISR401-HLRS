@@ -22,5 +22,6 @@
 | `evidencias/cnInformado_Anonimizado_PC04.pdf` | 24/12/2026 | No aplica | `2B2662FAA71DA40E8DF6E6D6CD3CCE56EC84138B2D6E7599A568EE0B3E68B37B` |
 | `evidencias/cnInformado_Anonimizado_PC05.pdf` | 24/12/2026 | No aplica | `B102224F17EFDB4049E52126224DA7D64754EAEF79EC051F3F95267AFB163549` |
 | `evidencias/cnInformado_Anonimizado_PC06.pdf` | 25/12/2026 | No aplica | `51142324E00E85C21897AAD08DC8CFF3F226386DF1BCE4336384AB8FCBBE3A8C` |
+| `evidencias/cnInformado_Anonimizado_PC07.pdf` | 26/12/2026 | No aplica | `75B67D5C0EE10DE405EAA7A01A25A6C39B3ABCC356888DAD6543D96DD9E96072` |
 
 Los archivos que contienen datos personales de terceros, firmas, consentimientos y demás información privada se conservan en una carpeta institucional privada de UTEQ (@uteq.edu.ec), compartida con el docente. No se publican esos archivos ni datos personales de terceros en este repositorio.
