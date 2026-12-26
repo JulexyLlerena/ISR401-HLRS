@@ -991,7 +991,31 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 		\end{xltabular}
 	}
 	\section{Requisitos funcionales candidatos}
+    	La Tabla~\ref{tab:rf} presenta 21 requisitos funcionales candidatos, validados con la propietaria y redactados según las características de claridad y verificabilidad de la norma ISO/IEC/IEEE 29148:2018~\cite{iso29148}. Las fuentes son el registro de primer contacto (RPC), las entrevistas (PC01 a PC06) y las preguntas del cuestionario (ENC-P).
 
+	{\footnotesize
+		\renewcommand{\arraystretch}{1.2}
+		\begin{xltabular}{\textwidth}{@{}lZ{1.55}Z{0.45}@{}}
+			\caption{Requisitos funcionales candidatos.}\label{tab:rf}\\
+			\toprule
+			ID & Descripción & Fuente \\
+			\midrule
+			\endfirsthead
+			\toprule
+			ID & Descripción & Fuente \\
+			\midrule
+			\endhead
+			\bottomrule
+			\endfoot
+			RF-01 & El sistema deberá permitir el acceso a la información únicamente a la propietaria, después de validar su usuario y contraseña. & PC01 \\
+			RF-02 & El sistema deberá permitir registrar, consultar y actualizar el nombre, el contacto y, de forma opcional, la dirección de entrega de cada cliente. & PC01 \\
+			RF-03 & El sistema deberá registrar cada pedido personalizado con el cliente, la descripción, la cantidad, los colores, el tamaño, el texto a incluir, las imágenes de referencia, el precio total y la fecha de entrega. & RPC, PC01, PC02, PC03, PC05 \\
+			RF-04 & El sistema deberá generar un resumen de cada pedido para enviarlo al cliente y deberá permitir registrar la fecha de su aprobación. & PC02, PC03, PC06 \\
+			RF-05 & El sistema deberá permitir modificar un pedido no entregado y deberá conservar el historial de cada cambio con la fecha, el valor anterior y el valor nuevo. & PC02, PC03, PC06 \\
+			RF-06 & El sistema deberá recalcular el saldo pendiente cada vez que cambie el precio total de un pedido. & PC02, PC03, PC06 \\
+			RF-07 & El sistema deberá permitir asignar a cada pedido el estado registrado, aprobado, en elaboración, listo, entregado o cancelado, junto con la fecha del cambio. & RPC, PC02--PC06, ENC-P4 \\
+		\end{xltabular}
+	}
 	
 
 	\section{Análisis de requisitos}
