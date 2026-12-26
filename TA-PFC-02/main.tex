@@ -1184,7 +1184,24 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 	
 
 	\subsection{Caso de uso detallado 1}
-	
+		{\small
+		\begin{xltabular}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.2cm}Y@{}}
+			\caption{CU-01: Registrar pedido personalizado.}\label{tab:cu01}\\
+			\toprule
+			\endfirsthead
+			\toprule
+			\endhead
+			\bottomrule
+			\endfoot
+			Actor & Propietaria. \\
+			\midrule
+			Requisitos & RF-02, RF-03, RF-04. \\
+			\midrule
+			Precondiciones & La propietaria ha iniciado sesión y dispone de los datos acordados con el cliente. \\
+			\midrule
+			Flujo principal & 1. La propietaria selecciona \emph{Nuevo pedido}.\newline 2. El sistema solicita el cliente.\newline 3. La propietaria busca y selecciona al cliente.\newline 4. La propietaria ingresa la descripción, la cantidad, los colores, el tamaño, el texto, las imágenes, el precio total y la fecha de entrega.\newline 5. El sistema valida los datos obligatorios.\newline 6. La propietaria confirma el registro.\newline 7. El sistema guarda el pedido con estado \emph{registrado} y genera su resumen. \\
+		\end{xltabular}
+	}
 
 	\subsection{Caso de uso detallado 2}
 	
