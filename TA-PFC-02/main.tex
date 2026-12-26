@@ -1120,7 +1120,7 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
     Todos los objetivos y módulos cuentan con al menos un requisito. Sin embargo, la especificación todavía no está completa, pues falta realizar la observación no participante. Además, no se ha definido la política de devolución del anticipo ante una cancelación ni la fecha límite para recibir pedidos en temporada alta (PC02). Finalmente, los requisitos no funcionales de usabilidad, privacidad y seguridad (PC01, ENC-P12) deben especificarse con criterios medibles.
 
 	\section{Priorización MoSCoW}
-    Se aplica la técnica MoSCoW~\cite{clegg1994case}, que clasifica los requisitos en \textit{Must} (imprescindible), \textit{Should} (importante, aunque existe una alternativa temporal), \textit{Could} (deseable) y \textit{Won't} (fuera de esta versión). El riesgo describe la consecuencia de omitir el requisito o la dificultad de implementarlo. La Tabla~\ref{tab:moscow} justifica la prioridad de los 21 requisitos. Las prioridades fueron validadas con la propietaria.
+    	Se aplica la técnica MoSCoW~\cite{clegg1994case}, que clasifica los requisitos en \textit{Must} (imprescindible), \textit{Should} (importante, aunque existe una alternativa temporal), \textit{Could} (deseable) y \textit{Won't} (fuera de esta versión). El riesgo describe la consecuencia de omitir el requisito o la dificultad de implementarlo. La Tabla~\ref{tab:moscow} justifica la prioridad de los 21 requisitos. Las prioridades fueron validadas con la propietaria.
 
 	{\footnotesize
 		\renewcommand{\arraystretch}{1.2}
@@ -1146,6 +1146,17 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 			RF-11 & Must & Registra el dinero recibido. & Alto: abonos perdidos entre los mensajes. \\
 			RF-12 & Must & Contribuye a cumplir OBJ-03. & Alto: saldos sin cobrar o mal cobrados. \\
 			RF-16 & Must & Cierra el ciclo del pedido. & Medio: no se puede demostrar la entrega. \\
+			RF-04 & Should & Confirma el acuerdo antes de elaborar. & Medio: retrabajo, aunque el resumen puede redactarse a mano. \\
+			RF-09 & Should & Contribuye a cumplir OBJ-02. & Medio: búsquedas lentas, aunque existe el listado. \\
+			RF-13 & Should & Da seguridad al cliente sobre su pago. & Medio: dudas, aunque puede usarse el comprobante actual. \\
+			RF-14 & Should & Agiliza la comunicación por el canal preferido. & Medio: avisos tardíos, aunque pueden redactarse a mano. \\
+			RF-15 & Should & Permite anticipar retrasos. & Medio: avisos el mismo día de la entrega. \\
+			RF-17 & Should & Informa la disponibilidad de los productos. & Medio: ofrecer productos agotados, aunque existe el conteo manual. \\
+			RF-18 & Should & Completa el registro de ingresos. & Medio: reportes de ventas incompletos. \\
+			RF-19 & Should & Responde a la información más solicitada. & Medio: exige mantener actualizados los precios y las fotos. \\
+			RF-20 & Should & Apoya las decisiones del negocio. & Medio: depende de que los registros estén completos. \\
+			RF-10 & Could & Ahorra tiempo en los pedidos repetidos. & Bajo: el pedido puede registrarse de nuevo. \\
+			RF-21 & Could & Permite estimar el gasto en materiales. & Bajo: la operación puede continuar sin él y exige un registro adicional. \\
 		\end{xltabular}
 	}
 	
