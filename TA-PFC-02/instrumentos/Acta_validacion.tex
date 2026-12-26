@@ -1,0 +1,130 @@
+% Acta de validacion de requisitos (PC01)
+
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[a4paper,top=1.35cm,bottom=1.35cm,left=1.8cm,right=1.8cm,headheight=12pt,headsep=0.2cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[most]{tcolorbox}
+\usepackage{tabularx}
+\usepackage{amssymb}
+\usepackage{setspace}
+\usepackage[hidelinks]{hyperref}
+
+% Colores institucionales
+\definecolor{uteqverde}{HTML}{2C5F2D}
+\definecolor{uteqazul}{HTML}{1E4D8B}
+\definecolor{uteqoro}{HTML}{D4A017}
+\definecolor{rowgray}{HTML}{F2F4F2}
+
+% Interlineado y espaciado general
+\setstretch{1.08}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+% Encabezado y pie
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\scriptsize\color{uteqverde} ISR-401 Ingeniería de Requerimientos $\cdot$ Acta de validación de requisitos}
+\fancyfoot[R]{\scriptsize\color{uteqverde} Página \thepage\ de \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\renewcommand{\footrule}{{\color{uteqoro}\hrule width\headwidth height\footrulewidth \vskip\footruleskip}}
+
+% Estilo de seccion
+\newcommand{\seccion}[1]{%
+    \par\vspace{6pt}%
+    \noindent{\color{uteqverde}\normalsize\bfseries #1}\par%
+    \vspace{-3pt}{\color{uteqoro}\rule{\linewidth}{0.8pt}}\par\vspace{-5pt}%
+}
+
+% Etiqueta destacada
+\newcommand{\etiqueta}[1]{\textcolor{uteqverde}{\bfseries #1}}
+
+\setlist[enumerate,1]{label=\textcolor{uteqverde}{\bfseries\arabic*.},itemsep=2pt,topsep=2pt,leftmargin=22pt}
+\setlist[itemize,1]{label=\textcolor{uteqoro}{\textbullet},itemsep=1pt,topsep=2pt,leftmargin=16pt}
+
+\begin{document}
+
+    \begin{center}
+        {\small\color{uteqazul}\bfseries FACULTAD DE CIENCIAS DE LA COMPUTACIÓN $\cdot$ CARRERA DE SOFTWARE}\\[4pt]
+        {\Large\color{uteqverde}\bfseries ACTA DE VALIDACIÓN DE REQUISITOS}\\[3pt]
+        {\small Proyecto Fin de Curso $\cdot$ Ingeniería de Requerimientos (ISR-401)}
+    \end{center}
+
+    \seccion{VALIDACIÓN. Propietaria (PC01)}
+
+    \begin{tcolorbox}[enhanced,colback=rowgray,colframe=uteqverde,boxrule=0.6pt,arc=1.5mm,left=4pt,right=4pt,top=3pt,bottom=3pt]
+        \small
+        \etiqueta{Objetivo:} Dejar constancia de los puntos del proyecto (grupo HLRS, TA-PFC-02) que la propietaria revisó con el equipo y de su conformidad u observaciones.
+    \end{tcolorbox}
+
+    \etiqueta{Fecha de la validación:} \rule{4.5cm}{0.4pt}
+
+    \etiqueta{Medio:} $\square$ Presencial \quad $\square$ Llamada \quad $\square$ WhatsApp
+
+    \seccion{Puntos revisados}
+
+    {\renewcommand{\arraystretch}{1.55}
+    \small
+    \begin{tabularx}{\linewidth}{|X|c|c|}
+        \hline
+        \rowcolor{rowgray}\etiqueta{Punto} & \etiqueta{Conforme} & \etiqueta{Con cambios} \\
+        \hline
+        Los 21 requisitos funcionales (RF-01 a RF-21) & $\square$ & $\square$ \\
+        \hline
+        La prioridad MoSCoW de cada requisito & $\square$ & $\square$ \\
+        \hline
+        La resolución de los cuatro conflictos (CF-01 a CF-04) & $\square$ & $\square$ \\
+        \hline
+        El plazo de 48 horas para resaltar entregas próximas (RF-15) & $\square$ & $\square$ \\
+        \hline
+        Las ocho partes interesadas (PI-01 a PI-08) & $\square$ & $\square$ \\
+        \hline
+        Las líneas base de los objetivos del proyecto & $\square$ & $\square$ \\
+        \hline
+    \end{tabularx}}
+
+    \seccion{Observaciones}
+
+    \vspace{5pt}
+    \rule{\linewidth}{0.4pt}\\[10pt]
+    \rule{\linewidth}{0.4pt}\\[10pt]
+    \rule{\linewidth}{0.4pt}
+
+    \seccion{Constancia de validación de líneas base}
+
+    \small
+    Declaro que las líneas base de los objetivos del proyecto fueron revisadas y validadas conjuntamente con el equipo, y que los valores registrados reflejan la situación actual del establecimiento.
+
+    \vspace{1cm}
+    \begin{center}
+        \rule{6.5cm}{0.4pt}\\[-1pt]
+        Firma de la propietaria (PC01)\\[5pt]
+        Nombre: \rule{5cm}{0.4pt}\\[5pt]
+        Fecha: \rule{3cm}{0.4pt}
+    \end{center}
+
+    \seccion{Firmas}
+
+    Declaro que revisé los puntos marcados y que las respuestas anteriores reflejan mi opinión.
+
+    \vspace{1cm}
+    \begin{minipage}[t]{0.46\linewidth}
+        \centering\rule{\linewidth}{0.4pt}\\[-1pt]
+        Firma de la participante (PC01)\\[5pt]
+        Fecha de firma: \rule{2.5cm}{0.4pt}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.46\linewidth}
+        \centering\rule{\linewidth}{0.4pt}\\[-1pt]
+        Nombre y firma del integrante\\[5pt]
+        Fecha de firma: \rule{2.5cm}{0.4pt}
+    \end{minipage}
+
+\end{document}
