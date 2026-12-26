@@ -4,7 +4,7 @@
 
 - **Rol del participante:** Cliente frecuente de Pauly Creative’s Craft.
 
-- **Modalidad:** Entrevista semiestructurada (cliente simulado).
+- **Modalidad:** Entrevista semiestructurada.
 
 - **Fecha:** 26/12/2026
 
