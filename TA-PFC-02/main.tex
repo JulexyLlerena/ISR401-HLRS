@@ -1232,7 +1232,25 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 	}
 
 	\subsection{Caso de uso detallado 3}
-	
+	{\small
+		\begin{xltabular}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.2cm}Y@{}}
+			\caption{CU-03: Actualizar estado del pedido y generar aviso.}\label{tab:cu03}\\
+			\toprule
+			\endfirsthead
+			\toprule
+			\endhead
+			\bottomrule
+			\endfoot
+			Actor & Propietaria. \\
+			\midrule
+			Requisitos & RF-07, RF-14, RF-16. \\
+			\midrule
+			Precondiciones & La propietaria ha iniciado sesión y existe un pedido que no está entregado ni cancelado. \\
+			\midrule
+			Flujo principal & 1. La propietaria abre el pedido.\newline 2. El sistema muestra el estado actual y los datos de entrega.\newline 3. La propietaria selecciona el nuevo estado.\newline 4. El sistema guarda el estado y la fecha del cambio.\newline 5. La propietaria solicita el aviso.\newline 6. El sistema genera el texto con el pedido, el estado, la fecha de entrega y el saldo.\newline 7. La propietaria copia el texto y lo envía por WhatsApp fuera del sistema. \\
+			\midrule
+		\end{xltabular}
+	}
 
     \section{Análisis crítico}
     
