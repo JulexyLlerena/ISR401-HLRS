@@ -1037,8 +1037,29 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 
 	\section{Análisis de requisitos}
 
-	\subsection{Conflictos y resolución}
-	
+\subsection{Conflictos y resolución}
+
+La Tabla~\ref{tab:conflictos} documenta los conflictos detectados entre las necesidades, las restricciones y el alcance, junto con las resoluciones validadas con la propietaria.
+
+{\small
+	\begin{xltabular}{\textwidth}{@{}lZ{1}Z{0.75}Z{1.25}@{}}
+		\caption{Conflictos y resolución.}\label{tab:conflictos}\\
+		\toprule
+		ID & Conflicto & Alternativas & Resolución \\
+		\midrule
+		\endfirsthead
+		\toprule
+		ID & Conflicto & Alternativas & Resolución \\
+		\midrule
+		\endhead
+		\bottomrule
+		\endfoot
+		CF-01 & Los clientes desean consultar el estado y el saldo por sí mismos (PC04--PC06, ENC-P10), pero la propietaria quiere ser la única persona con acceso (PC01). & Crear un portal de clientes o enviar mensajes desde la propietaria. & Se mantiene un único acceso (RF-01). La información llega al cliente mediante resúmenes, constancias y avisos (RF-04, RF-13, RF-14), con lo que se respetan la privacidad y el alcance. \\
+		CF-02 & Los clientes piden confirmaciones, fotos y avisos frecuentes (PC02, PC06), pero la propietaria trabaja sola y necesita pasos sencillos (PC01). & Enviar los avisos automáticamente o generar el texto para un envío manual. & El sistema genera el texto en una sola acción (RF-14). El envío automático queda excluido porque requiere integrar un servicio externo de mensajería. \\
+		CF-03 & La propietaria desea controlar el material disponible (PC01), pero el inventario de insumos está excluido del alcance. & Ampliar el alcance o registrar únicamente el gasto. & Se registra solo el gasto por pedido (RF-21). Se acordó con la propietaria dejar el inventario de insumos para una versión futura. \\
+		CF-04 & Los clientes cambian el pedido después de acordarlo (PC02, PC03, PC06), mientras que la elaboración inicia con un precio y un anticipo definidos (PC01). & Impedir los cambios o permitirlos de forma controlada. & Se permiten los cambios antes de la entrega, con historial y saldo recalculado (RF-05, RF-06), además de un nuevo resumen para su aprobación (RF-04). \\
+	\end{xltabular}
+}
 
 	\subsection{Dependencias}
 	
