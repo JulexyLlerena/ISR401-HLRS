@@ -1249,6 +1249,10 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 			\midrule
 			Flujo principal & 1. La propietaria abre el pedido.\newline 2. El sistema muestra el estado actual y los datos de entrega.\newline 3. La propietaria selecciona el nuevo estado.\newline 4. El sistema guarda el estado y la fecha del cambio.\newline 5. La propietaria solicita el aviso.\newline 6. El sistema genera el texto con el pedido, el estado, la fecha de entrega y el saldo.\newline 7. La propietaria copia el texto y lo envía por WhatsApp fuera del sistema. \\
 			\midrule
+			Flujos alternativos & \textbf{3a. Cambio de fecha:} la propietaria ingresa la nueva fecha y el sistema la registra en el historial antes de generar el aviso.\newline \textbf{3b. Pedido entregado:} el sistema solicita la modalidad y la confirmación de recepción. Si existe saldo, lo advierte antes de guardar. \\
+			\midrule
+			Postcondiciones & El estado y, cuando corresponda, la nueva fecha o la entrega quedan registrados en el historial. \\
+			
 		\end{xltabular}
 	}
 
