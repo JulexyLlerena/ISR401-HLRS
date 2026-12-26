@@ -1062,6 +1062,36 @@ La Tabla~\ref{tab:conflictos} documenta los conflictos detectados entre las nece
 }
 
 	\subsection{Dependencias}
+
+	La Tabla~\ref{tab:dependencias} indica los requisitos que necesitan que otros estén disponibles. RF-01 es una condición de acceso para todos.
+
+	{\small
+		\begin{xltabular}{\textwidth}{@{}Z{0.5}Z{0.6}Z{1.9}@{}}
+			\caption{Dependencias entre requisitos.}\label{tab:dependencias}\\
+			\toprule
+			Requisito & Depende de & Razón \\
+			\midrule
+			\endfirsthead
+			\toprule
+			Requisito & Depende de & Razón \\
+			\midrule
+			\endhead
+			\bottomrule
+			\endfoot
+			RF-03 & RF-02 & Todo pedido pertenece a un cliente registrado. \\
+			RF-04, RF-05 & RF-03 & Se resume o modifica un pedido existente. \\
+			RF-06 & RF-05, RF-11 & El saldo depende del valor total vigente y de los pagos. \\
+			RF-07, RF-08, RF-09 & RF-03 & Operan sobre pedidos registrados. \\
+			RF-10 & RF-03 & Copia las características de un pedido anterior. \\
+			RF-11 & RF-03, RF-18 & Cada pago se asocia a un pedido o a una venta. \\
+			RF-12, RF-13 & RF-11 & Utilizan los pagos registrados. \\
+			RF-14 & RF-02, RF-07 & El aviso utiliza el contacto y el estado. \\
+			RF-15, RF-16 & RF-07 & Requieren conocer el estado del pedido. \\
+			RF-18, RF-19 & RF-17 & Utilizan los productos registrados. \\
+			RF-20 & RF-11, RF-12, RF-18 & Los reportes consolidan pagos, saldos y ventas. \\
+			RF-21 & RF-03 & El gasto se asocia a un pedido. \\
+		\end{xltabular}
+	}
 	
 
 	\subsection{Completitud}
