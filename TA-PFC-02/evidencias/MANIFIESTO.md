@@ -25,3 +25,11 @@
 | `evidencias/cnInformado_Anonimizado_PC07.pdf` | 26/12/2026 | No aplica | `75B67D5C0EE10DE405EAA7A01A25A6C39B3ABCC356888DAD6543D96DD9E96072` |
 
 Los archivos que contienen datos personales de terceros, firmas, consentimientos y demás información privada se conservan en una carpeta institucional privada de UTEQ (@uteq.edu.ec), compartida con el docente. No se publican esos archivos ni datos personales de terceros en este repositorio.
+
+## Observaciones y validación de requisitos
+
+| Archivo | Fecha | Duración | Huella SHA-256 |
+|---|---|---|---|
+| `evidencias/Guia de Observación.pdf` | 24/12/2026 | 1:17:00 | `F2FE9B72F94879AD40ACF717F296F9897D947CDF871F6F92CCA7B06FAED2BC10` |
+| `evidencias/Observacion_S3_601_PC01_Anonimizada.jpg` | 24/12/2026 | No aplica | `3B2F70511DC1A4286CCB617E35AC4CEBCD026515CAA4944E2F92697F3C0A2B7A` |
+| `evidencias/Acta_Validacion_Anonimizada.pdf` | 26/12/2026 | No aplica | `407B5A5E40A16DC33B0BACDD448CB1DD5B51CF157A378F05CC119574FEF5B4CD` |
