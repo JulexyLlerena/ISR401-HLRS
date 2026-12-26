@@ -1200,6 +1200,10 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 			Precondiciones & La propietaria ha iniciado sesión y dispone de los datos acordados con el cliente. \\
 			\midrule
 			Flujo principal & 1. La propietaria selecciona \emph{Nuevo pedido}.\newline 2. El sistema solicita el cliente.\newline 3. La propietaria busca y selecciona al cliente.\newline 4. La propietaria ingresa la descripción, la cantidad, los colores, el tamaño, el texto, las imágenes, el precio total y la fecha de entrega.\newline 5. El sistema valida los datos obligatorios.\newline 6. La propietaria confirma el registro.\newline 7. El sistema guarda el pedido con estado \emph{registrado} y genera su resumen. \\
+			\midrule
+			Flujos alternativos & \textbf{3a. Cliente no registrado:} la propietaria registra al cliente y continúa en el paso 4.\newline \textbf{5a. Dato faltante o fecha anterior a la actual:} el sistema señala el campo, no guarda el pedido y regresa al paso 4. \\
+			\midrule
+			Postcondiciones & El pedido queda registrado y asociado a un cliente, con un saldo igual al precio total y un resumen disponible. \\
 		\end{xltabular}
 	}
 
