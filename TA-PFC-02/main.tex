@@ -1064,8 +1064,26 @@ La Tabla~\ref{tab:conflictos} documenta los conflictos detectados entre las nece
 	\subsection{Dependencias}
 	
 
-	\subsection{Completitud}
-	
+\subsection{Completitud}
+
+La Tabla~\ref{tab:completitud} contrasta los objetivos de negocio y los módulos del alcance con los requisitos.
+
+\begin{table}[H]
+	\centering
+	\caption{Cobertura de objetivos y módulos.}\label{tab:completitud}
+	\small
+	\begin{tabularx}{\textwidth}{@{}YY@{}}
+		\toprule
+		Objetivo o módulo & Requisitos \\
+		\midrule
+		OBJ-01: seguimiento de pedidos & RF-07, RF-08, RF-14, RF-15 \\
+		OBJ-02: tiempo de consulta & RF-08, RF-09, RF-10 \\
+		OBJ-03: anticipos y saldos & RF-06, RF-11, RF-12, RF-13 \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
+
+Todos los objetivos y módulos cuentan con al menos un requisito. Sin embargo, la especificación todavía no está completa, pues falta realizar la observación no participante. Además, no se ha definido la política de devolución del anticipo ante una cancelación ni la fecha límite para recibir pedidos en temporada alta (PC02). Finalmente, los requisitos no funcionales de usabilidad, privacidad y seguridad (PC01, ENC-P12) deben especificarse con criterios medibles.
 
 	\section{Priorización MoSCoW}
 
