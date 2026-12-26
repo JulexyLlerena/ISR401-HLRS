@@ -990,8 +990,9 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 			
 		\end{xltabular}
 	}
+    
 	\section{Requisitos funcionales candidatos}
-    	La Tabla~\ref{tab:rf} presenta 21 requisitos funcionales candidatos, validados con la propietaria y redactados según las características de claridad y verificabilidad de la norma ISO/IEC/IEEE 29148:2018~\cite{iso29148}. Las fuentes son el registro de primer contacto (RPC), las entrevistas (PC01 a PC06) y las preguntas del cuestionario (ENC-P).
+    La Tabla~\ref{tab:rf} presenta 21 requisitos funcionales candidatos, validados con la propietaria y redactados según las características de claridad y verificabilidad de la norma ISO/IEC/IEEE 29148:2018~\cite{iso29148}. Las fuentes son el registro de primer contacto (RPC), las entrevistas (PC01 a PC06) y las preguntas del cuestionario (ENC-P).
 
 	{\footnotesize
 		\renewcommand{\arraystretch}{1.2}
@@ -1014,6 +1015,13 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 			RF-05 & El sistema deberá permitir modificar un pedido no entregado y deberá conservar el historial de cada cambio con la fecha, el valor anterior y el valor nuevo. & PC02, PC03, PC06 \\
 			RF-06 & El sistema deberá recalcular el saldo pendiente cada vez que cambie el precio total de un pedido. & PC02, PC03, PC06 \\
 			RF-07 & El sistema deberá permitir asignar a cada pedido el estado registrado, aprobado, en elaboración, listo, entregado o cancelado, junto con la fecha del cambio. & RPC, PC02--PC06, ENC-P4 \\
+			RF-08 & El sistema deberá listar los pedidos pendientes ordenados por fecha de entrega. & PC01 \\
+			RF-09 & El sistema deberá permitir buscar pedidos por cliente, estado o rango de fechas. & PC01 \\
+			RF-10 & El sistema deberá permitir crear un pedido nuevo a partir de las características de un pedido anterior. & PC02, PC03, PC06 \\
+			RF-11 & El sistema deberá registrar cada abono o pago con el pedido o la venta asociada, el monto, la fecha y la forma de pago (efectivo o transferencia). & RPC, PC01, PC02, ENC-P5 \\
+			RF-12 & El sistema deberá mostrar el valor total, el valor pagado y el saldo de cada pedido, y deberá listar los pedidos con saldo por cobrar. & RPC, PC01, PC04--PC06 \\
+			RF-13 & El sistema deberá generar por cada pago una constancia que incluya el monto, la fecha y el saldo resultante, para que pueda enviarse al cliente. & PC02, PC03, PC05, ENC-P10 \\
+			RF-14 & El sistema deberá generar el texto de los avisos de confirmación, pedido listo y cambio de fecha, para que la propietaria los envíe por WhatsApp. & PC02--PC06, ENC-P6 \\
 		\end{xltabular}
 	}
 	
