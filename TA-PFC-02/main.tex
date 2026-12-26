@@ -1120,7 +1120,7 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
     Todos los objetivos y módulos cuentan con al menos un requisito. Sin embargo, la especificación todavía no está completa, pues falta realizar la observación no participante. Además, no se ha definido la política de devolución del anticipo ante una cancelación ni la fecha límite para recibir pedidos en temporada alta (PC02). Finalmente, los requisitos no funcionales de usabilidad, privacidad y seguridad (PC01, ENC-P12) deben especificarse con criterios medibles.
 
 	\section{Priorización MoSCoW}
-    Se aplica la técnica MoSCoW~\cite{clegg1994case}, que clasifica los requisitos en \textit{Must} (imprescindible), \textit{Should} (importante, aunque existe una alternativa temporal), \textit{Could} (deseable) y \textit{Won't} (fuera de esta versión). El riesgo describe la consecuencia de omitir el requisito o la dificultad de implementarlo. La Tabla~\ref{tab:moscow} justifica la prioridad de los 21 requisitos. Las prioridades fueron validadas con la propietaria.
+    	Se aplica la técnica MoSCoW~\cite{clegg1994case}, que clasifica los requisitos en \textit{Must} (imprescindible), \textit{Should} (importante, aunque existe una alternativa temporal), \textit{Could} (deseable) y \textit{Won't} (fuera de esta versión). El riesgo describe la consecuencia de omitir el requisito o la dificultad de implementarlo. La Tabla~\ref{tab:moscow} justifica la prioridad de los 21 requisitos. Las prioridades fueron validadas con la propietaria.
 
 	{\footnotesize
 		\renewcommand{\arraystretch}{1.2}
@@ -1159,6 +1159,23 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 			RF-21 & Could & Permite estimar el gasto en materiales. & Bajo: la operación puede continuar sin él y exige un registro adicional. \\
 		\end{xltabular}
 	}
+
+	En total se identifican 10 requisitos \textit{Must}, 9 \textit{Should} y 2 \textit{Could}. La Tabla~\ref{tab:wont} registra las capacidades clasificadas como \textit{Won't}, que no forman parte de los 21 requisitos candidatos.
+
+	\begin{table}[H]
+		\centering
+		\caption{Capacidades excluidas de esta versión (\textit{Won't}).}\label{tab:wont}
+		\small
+		\begin{tabularx}{\textwidth}{@{}Z{0.8}Z{1}Z{1.2}@{}}
+			\toprule
+			Capacidad & Valor de negocio & Riesgo que motiva la exclusión \\
+			\midrule
+			Portal de consulta para clientes & Reduciría las consultas repetidas. & Contradice el acceso único y amplía la exposición de datos. \\
+			Envío automático por WhatsApp & Ahorraría tiempo a la propietaria. & Depende de un servicio externo excluido del alcance. \\
+			Inventario de materiales e insumos & Permitiría controlar el material disponible. & Aumenta la carga de registro y el alcance del proyecto. \\
+			\bottomrule
+		\end{tabularx}
+	\end{table}
 	
 
 	\section{Casos de uso}
@@ -1276,7 +1293,7 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 			\seqsplit{8A252B0DB16D6BD40695961FC4F1829EC12CD0CE228933A15BE5C1C15519D1D0}
 			\\
 		Consentimiento\_\allowbreak Informado\_\allowbreak Anonimizado.pdf & Consentimiento de la propietaria & 20/11/2026 & --- & \seqsplit{B11B2ECC1DA9AC6B753FA004953D078AC9B30D91AA58C02CB0F7FF8FEC04EB9A} \\
-\end{xltabular}
+        \end{xltabular}
 	}
 	
 	% Anexo B. Instrumentos de elicitación
