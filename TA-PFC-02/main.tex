@@ -1208,7 +1208,26 @@ PI-08 & Consulta a la propietaria. & Información sobre los pedidos por recomend
 	}
 
 	\subsection{Caso de uso detallado 2}
-	
+	{\small
+		\begin{xltabular}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.2cm}Y@{}}
+			\caption{CU-02: Registrar abono o pago.}\label{tab:cu02}\\
+			\toprule
+			\endfirsthead
+			\toprule
+			\endhead
+			\bottomrule
+			\endfoot
+			Actor & Propietaria. \\
+			\midrule
+			Requisitos & RF-11, RF-12, RF-13. \\
+			\midrule
+			Precondiciones & La propietaria ha iniciado sesión y existe un pedido no cancelado con un saldo mayor que cero. \\
+			\midrule
+			Flujo principal & 1. La propietaria busca y abre el pedido.\newline 2. El sistema muestra el valor total, el valor pagado y el saldo.\newline 3. La propietaria selecciona \emph{Registrar pago}.\newline 4. La propietaria ingresa el monto, la fecha y la forma de pago.\newline 5. El sistema valida el monto y guarda el pago.\newline 6. El sistema actualiza el saldo.\newline 7. El sistema genera la constancia de pago. \\
+			\midrule
+		
+		\end{xltabular}
+	}
 
 	\subsection{Caso de uso detallado 3}
 	
