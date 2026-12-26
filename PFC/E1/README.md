@@ -8,7 +8,7 @@ Este directorio contiene los archivos de la primera entrega del Proyecto Fin de 
 E1/
 ├── etica/
 ├── evidencias/
-│   ├── Carta_Aceptación_Anonimizada.pdf
+│   ├── Carta_Aceptación _Anonimizada.pdf
 │   ├── Registro_Primer_Contacto.pdf
 │   ├── Consentimiento_Informado_Anonimizado.pdf
 │   ├── MANIFIESTO.md
@@ -43,11 +43,10 @@ Los instrumentos se encuentran en la carpeta `instrumentos/`. No se incluyen com
 |---|---|
 | Problema de la organización | Se precisó a partir de lo manifestado por la propietaria sobre las dificultades para dar seguimiento a pedidos personalizados, abonos y entregas debido a que la información se encuentra distribuida entre WhatsApp y un cuaderno. |
 | Objetivos de negocio | Se reformularon para medir resultados del establecimiento relacionados con el seguimiento organizado de pedidos, el tiempo de consulta de información y el control de pagos completos y actualizados. |
-| Partes interesadas | Se organizaron ocho roles o grupos: cinco identificados inicialmente y tres propuestos para validación con la propietaria. También se aclaró que WhatsApp y las redes sociales son canales de comunicación, no partes interesadas. |
+| Partes interesadas | Se revisó su identificación y se incorporaron ocho partes interesadas. También se aclaró que WhatsApp y las redes sociales son canales de comunicación, no partes interesadas. |
 | Perspectivas del contexto | Se incorporaron las ocho perspectivas: uso, sujeto, TI, desarrollo, negocio, innovación, sociedad y técnica. |
-| Carta de aceptación | Fecha del documento: 17/11/2026. |
-| Consentimiento informado | Fecha del documento anonimizado: 21/11/2026. |
-| Registro del primer contacto | Fecha del registro: 20/11/2026. |
+| Carta de aceptación | Se corrigió su fecha al 20/11/2026. |
+| Consentimiento informado | Se actualizó el documento anonimizado con fecha 20/11/2026. |
 | Técnicas de elicitación | Se resumió la selección de técnicas mediante una tabla con la fuente de información y su justificación. |
 | Cronograma de sesiones | Se organizaron las fechas, duración, participantes y técnicas previstas, diferenciando la actividad realizada de las planificadas. |
 | Instrumentos | Se incorporó el guion de entrevista dirigido a clientes frecuentes, junto con sus archivos fuente LaTeX y PDF. |
