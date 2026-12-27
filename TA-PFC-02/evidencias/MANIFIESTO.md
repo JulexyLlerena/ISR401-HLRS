@@ -43,5 +43,5 @@ Los archivos originales que contienen datos personales de terceros, grabaciones 
 | Archivo | Fecha | Duración | Huella SHA-256 |
 |---|---|---|---|
 | `evidencias/Guia de Observación.pdf` | 24/12/2026 | 1:17:00 | `F2FE9B72F94879AD40ACF717F296F9897D947CDF871F6F92CCA7B06FAED2BC10` |
-| `evidencias/Observacion_S3_601_PC01_Anonimizada.jpeg` | 24/12/2026 | No aplica | `3B2F70511DC1A4286CCB617E35AC4CEBCD026515CAA4944E2F92697F3C0A2B7A` |
+| `evidencias/Observacion_S3_601_PC01_Anonimizada.jpeg` | 24/12/2026 | No aplica | `A7E82A765AF47DB7AAE7C52D0A85ECDD77388E5882A3052C48C52EA81D95410C` |
 | `evidencias/Acta_Validacion_Anonimizada.pdf` | 26/12/2026 | No aplica | `407B5A5E40A16DC33B0BACDD448CB1DD5B51CF157A378F05CC119574FEF5B4CD` |
