@@ -71,7 +71,8 @@ TA-PFC-02/
 │   ├── Acta_validacion.pdf
 │   └── Acta_validacion.tex
 ├── modelos/
-│   └── casos_uso_Artifex.mdj
+│   ├── casos_uso_Artifex.mdj
+│   └── matriz_poder_interes.drawio
 ├── main.tex
 ├── referencias.bib
 └── README.md
