@@ -120,15 +120,16 @@
 	
 	% 1. Introducción
 	
-	\section{Introducción}
-	
-	El presente documento corresponde a la segunda entrega del Proyecto Fin de Curso de la asignatura Ingeniería de Requerimientos (ISR-401). Su propósito es presentar la visión, el alcance, las partes interesadas, el contexto y el plan de elicitación de una propuesta de software orientada a apoyar la gestión de un local de manualidades, así como los resultados de la elicitación, el análisis y la priorización de los requisitos y los casos de uso.
-	
-	La propuesta consiste en desarrollar una aplicación web que permita organizar información relacionada con clientes, proveedores, productos terminados, pedidos, ventas, pagos, abonos y entregas. La iniciativa parte de la necesidad de analizar los procesos de gestión del establecimiento y determinar de qué manera un sistema informático podría contribuir a su organización y seguimiento, considerando estudios sobre la adopción de tecnologías de información y transformación digital en las pequeñas y medianas empresas~\cite{yuwono2024ict,diazarancibia2024digital}.
-	
-	En esta entrega se ejecutaron las actividades planificadas mediante un cuestionario a clientes, entrevistas con la propietaria y seis clientes, y una observación no participante. La información obtenida permitió contrastar los procesos descritos inicialmente y formular los requisitos de la propuesta.
-	
-	La documentación se estructura considerando los procesos de ingeniería de requisitos y la identificación de las partes interesadas, el contexto y las necesidades del sistema, de acuerdo con los lineamientos de la norma ISO/IEC/IEEE 29148:2018 \cite{iso29148}.
+	% Introducción
+    \section{Introducción}
+    
+    El presente documento corresponde a la segunda entrega del Proyecto Fin de Curso de la asignatura Ingeniería de Requerimientos (ISR-401). Su propósito es presentar la visión, el alcance, las partes interesadas, el contexto y el plan de elicitación de una propuesta de software orientada a apoyar la gestión de un local de manualidades, así como los resultados de la elicitación, el análisis y la priorización de los requisitos y los casos de uso.
+    
+    La propuesta consiste en desarrollar una aplicación web que permita organizar información relacionada con clientes, productos terminados, pedidos, ventas, pagos, abonos y entregas. La iniciativa parte de la necesidad de analizar los procesos de gestión del establecimiento y determinar de qué manera un sistema informático podría contribuir a su organización y seguimiento, considerando estudios sobre la adopción de tecnologías de información y transformación digital en las pequeñas y medianas empresas~\cite{yuwono2024ict,diazarancibia2024digital}.
+    
+    En esta entrega se ejecutaron las actividades planificadas mediante un cuestionario a clientes, entrevistas con la propietaria y seis clientes, y una observación no participante. La información obtenida permitió contrastar los procesos descritos inicialmente y formular los requisitos de la propuesta.
+    
+    La documentación se estructura considerando los procesos de ingeniería de requisitos y la identificación de las partes interesadas, el contexto y las necesidades del sistema, de acuerdo con los lineamientos de la norma ISO/IEC/IEEE 29148:2018 \cite{iso29148}.
 	
 	% 2. Organización real
 	
@@ -155,15 +156,12 @@
 	Para el desarrollo del proyecto se utilizará información obtenida mediante las actividades de elicitación autorizadas por la organización. Los datos que puedan identificar a clientes u otras personas, así como información interna sensible, serán excluidos de los documentos y repositorios públicos.
 	
 	\subsection{Problema identificado}
-	
-	El proyecto contempla el análisis de las necesidades relacionadas con la gestión comercial y administrativa de un emprendimiento dedicado a la elaboración y comercialización de productos de manualidades.
-	
-	Como punto de partida, se plantea estudiar aspectos relacionados con la gestión de pedidos, clientes, productos, ventas y demás actividades vinculadas al contexto del establecimiento, con el propósito de identificar posibles necesidades de información y oportunidades de mejora.
-	
-	
-	Como problema identificado, en el primer contacto realizado el 20/11/2026 la propietaria manifestó dificultades para dar seguimiento a los pedidos personalizados, a los abonos recibidos y a las entregas pendientes, debido a que esta información se encuentra distribuida entre WhatsApp y un cuaderno (Tabla~\ref{tab:perspectivas}; registro de primer contacto, secciones 3 y 4, página 1; Anexo~\ref{anx:manifiesto}). Las técnicas de elicitación planificadas permitirán profundizar en este problema, en particular en sus causas, su frecuencia y su efecto en el control de los pedidos, los abonos y las entregas~\cite{jimenez2024orders}.
-	
-	Por tanto, cualquier necesidad, dificultad o deficiencia identificada será documentada a partir de información verificable obtenida durante el levantamiento de requisitos, evitando divulgar datos internos o confidenciales del emprendimiento.
+
+    El proyecto contempla el análisis de las necesidades relacionadas con la gestión comercial y administrativa de un emprendimiento dedicado a la elaboración y comercialización de productos de manualidades.
+    
+    En el primer contacto realizado el 20/11/2026, la propietaria manifestó dificultades para dar seguimiento a los pedidos personalizados, a los abonos recibidos y a las entregas pendientes, debido a que esta información se encuentra distribuida entre WhatsApp y un cuaderno (Tabla~\ref{tab:perspectivas}; registro de primer contacto, secciones 3 y 4, página 1; Anexo~\ref{anx:manifiesto}). La elicitación posterior permitió profundizar en este problema y en su efecto sobre el control de los pedidos, los abonos y las entregas~\cite{jimenez2024orders}.
+    
+    La información presentada proviene de las actividades de elicitación y no divulga datos internos o confidenciales del emprendimiento.
 	
 	\subsection{Acuerdo con la organización}
 	
@@ -188,57 +186,57 @@
 	El sistema estará dirigido a la propietaria del establecimiento como única usuaria. Los clientes no tendrán acceso al sistema, pero participarán proporcionando información durante el levantamiento de requisitos.
 	
 
-\subsection{Objetivos de negocio}
-
-El negocio Pauly Creative's Craft busca mejorar la organización de sus pedidos,
-el control de los anticipos y saldos pendientes, y el seguimiento de las entregas.
-Actualmente, al tratarse de un emprendimiento pequeño, parte de esta información
-se registra mediante conversaciones de WhatsApp y anotaciones en cuadernos,
-lo que puede dificultar su consulta y actualización.
-
-A partir de esta situación, se plantean los siguientes objetivos de negocio.
-Las líneas base se medirán con la propietaria y las metas quedan sujetas a su validación.
-
-\begin{table}[H]
-	\centering
-	\caption{Objetivos de negocio medibles}
-	\small
-	\begin{tabular}{|p{3.2cm}|p{4.1cm}|p{3.1cm}|p{3.1cm}|}
-		\hline
-		\textbf{Objetivo} & \textbf{Indicador} &
-		\textbf{Línea base} & \textbf{Meta propuesta} \\
-		\hline
-		
-		OBJ-01: Mejorar el seguimiento de los pedidos.
-		&
-		Porcentaje de pedidos cuyo estado puede consultarse de forma organizada.
-		&
-		Por medir.
-		&
-		Alcanzar al menos el 95\%. \\
-		\hline
-		
-		OBJ-02: Reducir el tiempo dedicado a consultar información de los pedidos.
-		&
-		Tiempo promedio para localizar los datos de un pedido.
-		&
-		Por medir.
-		&
-		Reducirlo a un máximo de 2 minutos. \\
-		\hline
-		
-		OBJ-03: Mejorar el control de los anticipos y saldos pendientes.
-		&
-		Porcentaje de pedidos con información de pagos completa y actualizada.
-		&
-		Por medir.
-		&
-		Alcanzar al menos el 95\%. \\
-		\hline
-		
-	\end{tabular}
-\end{table}
-
+    \subsection{Objetivos de negocio}
+    
+    El negocio Pauly Creative's Craft busca mejorar la organización de sus pedidos,
+    el control de los anticipos y saldos pendientes, y el seguimiento de las entregas.
+    Actualmente, al tratarse de un emprendimiento pequeño, parte de esta información
+    se registra mediante conversaciones de WhatsApp y anotaciones en cuadernos,
+    lo que puede dificultar su consulta y actualización.
+    
+    A partir de esta situación, se plantean los siguientes objetivos de negocio.
+    Las líneas base todavía no se han medido y, en el acta de validación, la propietaria marcó este punto ``con cambios''. Por ello, las metas son propuestas sujetas a medición.
+    
+    \begin{table}[H]
+    	\centering
+    	\caption{Objetivos de negocio medibles}
+    	\small
+    	\begin{tabular}{|p{3.2cm}|p{4.1cm}|p{3.1cm}|p{3.1cm}|}
+    		\hline
+    		\textbf{Objetivo} & \textbf{Indicador} &
+    		\textbf{Línea base} & \textbf{Meta propuesta} \\
+    		\hline
+    		
+    		OBJ-01: Mejorar el seguimiento de los pedidos.
+    		&
+    		Porcentaje de pedidos cuyo estado puede consultarse de forma organizada.
+    		&
+    		Por medir.
+    		&
+    		Alcanzar al menos el 95\%. \\
+    		\hline
+    		
+    		OBJ-02: Reducir el tiempo dedicado a consultar información de los pedidos.
+    		&
+    		Tiempo promedio para localizar los datos de un pedido.
+    		&
+    		Por medir.
+    		&
+    		Reducirlo a un máximo de 2 minutos. \\
+    		\hline
+    		
+    		OBJ-03: Mejorar el control de los anticipos y saldos pendientes.
+    		&
+    		Porcentaje de pedidos con información de pagos completa y actualizada.
+    		&
+    		Por medir.
+    		&
+    		Alcanzar al menos el 95\%. \\
+    		\hline
+    		
+    	\end{tabular}
+    \end{table}
+    
 	
 	\subsection{Alcance}
 	
@@ -290,102 +288,102 @@ Las líneas base se medirán con la propietaria y las metas quedan sujetas a su 
 		\item \textbf{Validación:} las funcionalidades y sus prioridades deberán revisarse con la propietaria y los demás participantes del proyecto.
 	\end{itemize}
 	
-
-% 4. Partes interesadas
-
-\section{Partes interesadas}
-
-\subsection{Identificación}
-
-Las partes interesadas se identifican como roles y grupos de personas que tienen interés en las actividades del establecimiento o que pueden verse afectados por el sistema propuesto. La identificación inicial se basa en la información disponible sobre Pauly Creative's Craft y en el primer contacto realizado con la propietaria.
-
-Se identifican ocho roles o grupos. Esta identificación es preliminar y deberá confirmarse mediante las actividades de elicitación.
-
-WhatsApp y las redes sociales se consideran canales de comunicación, no partes interesadas. Las entidades financieras tampoco se incluyen, debido a que no se ha identificado una participación directa de estas en los procesos comprendidos en el alcance de la propuesta.
-
-{\small
-	\begin{xltabular}{\textwidth}{@{}lZ{0.75}Z{1.6}Z{1}Z{0.65}@{}}
-		\caption{Partes interesadas identificadas.}\label{tab:interesados}\\
-		\toprule
-		ID & Rol o grupo & Interés & Poder o influencia & Disponibilidad \\
-		\midrule
-		\endfirsthead
-		\toprule
-		ID & Rol o grupo & Interés & Poder o influencia & Disponibilidad \\
-		\midrule
-		\endhead
-		\bottomrule
-		\endfoot
-		
-		PI-01 &
-		Propietaria y única usuaria &
-		Gestionar los pedidos personalizados, controlar los abonos y las entregas, y consultar la información comercial del establecimiento. &
-		Alto. Toma las decisiones operativas y será responsable de validar los requisitos del sistema. &
-		Alta, sujeta a la carga de trabajo y a la coordinación previa de las sesiones. \\
-		
-		PI-02 &
-		Clientes frecuentes &
-		Recibir los pedidos conforme a lo solicitado, conocer las condiciones de compra y mantener claridad sobre los abonos realizados. &
-		Bajo. No operan el sistema ni toman decisiones sobre sus requisitos. &
-		Media. Su participación se plantea mediante entrevista y cuestionario digital. \\
-		
-		PI-03 &
-		Clientes de una sola vez &
-		Recibir atención adecuada, información clara sobre sus compras y sus productos o encargos. &
-		Bajo. Su participación se relaciona con la experiencia de compra. &
-		Baja. Su participación se plantea mediante entrevista y cuestionario digital. \\
-		
-		PI-04 &
-		Personal de entrega o cooperativa de encomiendas &
-		Recibir información correcta sobre el destino de los pedidos y facilitar su entrega al destinatario correspondiente. &
-		Bajo. Participa en la distribución física, sin intervenir en las decisiones del sistema. &
-		Baja. La información sobre este rol se obtendrá inicialmente mediante la propietaria. \\
-		
-		PI-05 &
-		Familiar colaborador &
-		Apoyar puntualmente en la elaboración artesanal cuando aumenta la carga de trabajo. &
-		Bajo. No se ha identificado que utilice el sistema ni que tome decisiones administrativas. &
-		Media. La información sobre su participación se consultará con la propietaria. \\
-		
-		PI-06 &
-		Personal de librerías locales &
-		Facilitar la adquisición de materiales necesarios para la elaboración de productos personalizados. &
-		Bajo. Su participación se limita al abastecimiento de materiales y no interviene en las decisiones del sistema. &
-		Media. La información sobre este rol se obtendrá mediante la propietaria. \\
-		
-		PI-07 &
-		Destinatarios de regalos personalizados &
-		Recibir los productos elaborados conforme a las características y condiciones solicitadas por quien realiza el pedido. &
-		Bajo. Su interés se relaciona con la calidad y conformidad del producto recibido. &
-		Baja. Su participación dependerá de la disponibilidad y autorización del cliente. \\
-		
-		PI-08 &
-		Personas que realizan pedidos por recomendación &
-		Conocer los productos disponibles, sus precios y las condiciones para realizar encargos personalizados. &
-		Bajo. Pueden influir indirectamente en la demanda y crecimiento del negocio. &
-		Media. Su participación se podrá consultar mediante la propietaria. \\
-		
-	\end{xltabular}
-}
-
-\subsection{Matriz poder--interés}
-	
-	\begin{figure}[!htbp]
-		\centering
-		\figuraopcional{matriz_poder_interes.png}{0.85\textwidth}{Exportar la matriz poder--interés desde modelos/}
-		\caption{Matriz poder--interés de las partes interesadas.}
-		\label{fig:poder-interes}
-	\end{figure}
-	
-	La Figura~\ref{fig:poder-interes} ubica a las ocho partes interesadas según su nivel de poder o influencia sobre el proyecto y su grado de interés en los resultados del sistema:
-	
-	\begin{itemize}
-		\item \textbf{Gestionar de cerca (Alto poder / Alto interés):} Se ubica la \textbf{Propietaria (PI-01)}, porque será la única usuaria operativa de la aplicación web, conoce los procesos del establecimiento y tiene la autoridad para aprobar o ajustar los requisitos funcionales.
-		\item \textbf{Mantener satisfechos (Alto poder / Bajo interés):} No se identifican partes interesadas en este cuadrante, ya que las decisiones relacionadas con el sistema se encuentran centralizadas en la propietaria, quien además presenta un alto interés en sus resultados.
-		\item \textbf{Mantener informados (Bajo poder / Alto interés):} Se ubican los \textbf{Clientes frecuentes (PI-02)}, debido a que tienen interés en recibir sus pedidos conforme a lo solicitado y dentro de los tiempos acordados, aunque no tienen poder de decisión sobre el sistema.
-		\item \textbf{Monitorear (Bajo poder / Bajo interés):} Se ubican los \textbf{Clientes de una sola vez (PI-03)}, el \textbf{Personal de entrega / Cooperativa de encomiendas (PI-04)}, el \textbf{Familiar colaborador (PI-05)}, el \textbf{Personal de librerías locales (PI-06)}, los \textbf{Destinatarios de regalos (PI-07)} y las \textbf{Personas que piden por recomendación (PI-08)}. Su participación es indirecta y no intervienen en las decisiones ni en la operación de la aplicación web. Sus necesidades y actividades se considerarán mediante la información proporcionada por la propietaria y las actividades de elicitación previstas.
-	\end{itemize}
-	
+    
+    % 4. Partes interesadas
+    
+    \section{Partes interesadas}
+    
+    \subsection{Identificación}
+    
+    Las partes interesadas se identifican como roles y grupos de personas que tienen interés en las actividades del establecimiento o que pueden verse afectados por el sistema propuesto. La identificación inicial se basó en la información disponible sobre Pauly Creative's Craft y en el primer contacto realizado con la propietaria.
+    
+    Se identifican ocho roles o grupos, con los que la propietaria manifestó su conformidad en la validación del 26/12/2026.
+    
+    WhatsApp y las redes sociales se consideran canales de comunicación, no partes interesadas. Las entidades financieras tampoco se incluyen, debido a que no se ha identificado una participación directa de estas en los procesos comprendidos en el alcance de la propuesta.
+    
+    {\small
+    	\begin{xltabular}{\textwidth}{@{}lZ{0.75}Z{1.6}Z{1}Z{0.65}@{}}
+    		\caption{Partes interesadas identificadas.}\label{tab:interesados}\\
+    		\toprule
+    		ID & Rol o grupo & Interés & Poder o influencia & Disponibilidad \\
+    		\midrule
+    		\endfirsthead
+    		\toprule
+    		ID & Rol o grupo & Interés & Poder o influencia & Disponibilidad \\
+    		\midrule
+    		\endhead
+    		\bottomrule
+    		\endfoot
+    		
+    		PI-01 &
+    		Propietaria y única usuaria &
+    		Gestionar los pedidos personalizados, controlar los abonos y las entregas, y consultar la información comercial del establecimiento. &
+    		Alto. Toma las decisiones operativas y será responsable de validar los requisitos del sistema. &
+    		Alta, sujeta a la carga de trabajo y a la coordinación previa de las sesiones. \\
+    		
+    		PI-02 &
+    		Clientes frecuentes &
+    		Recibir los pedidos conforme a lo solicitado, conocer las condiciones de compra y mantener claridad sobre los abonos realizados. &
+    		Bajo. No operan el sistema ni toman decisiones sobre sus requisitos. &
+    		Media. Su participación se plantea mediante entrevista y cuestionario digital. \\
+    		
+    		PI-03 &
+    		Clientes de una sola vez &
+    		Recibir atención adecuada, información clara sobre sus compras y sus productos o encargos. &
+    		Bajo. Su participación se relaciona con la experiencia de compra. &
+    		Baja. Su participación se plantea mediante entrevista y cuestionario digital. \\
+    		
+    		PI-04 &
+    		Personal de entrega o cooperativa de encomiendas &
+    		Recibir información correcta sobre el destino de los pedidos y facilitar su entrega al destinatario correspondiente. &
+    		Bajo. Participa en la distribución física, sin intervenir en las decisiones del sistema. &
+    		Baja. La información sobre este rol se obtendrá inicialmente mediante la propietaria. \\
+    		
+    		PI-05 &
+    		Familiar colaborador &
+    		Apoyar puntualmente en la elaboración artesanal cuando aumenta la carga de trabajo. &
+    		Bajo. No se ha identificado que utilice el sistema ni que tome decisiones administrativas. &
+    		Media. La información sobre su participación se consultará con la propietaria. \\
+    		
+    		PI-06 &
+    		Personal de librerías locales &
+    		Facilitar la adquisición de materiales necesarios para la elaboración de productos personalizados. &
+    		Bajo. Su participación se limita al abastecimiento de materiales y no interviene en las decisiones del sistema. &
+    		Media. La información sobre este rol se obtendrá mediante la propietaria. \\
+    		
+    		PI-07 &
+    		Destinatarios de regalos personalizados &
+    		Recibir los productos elaborados conforme a las características y condiciones solicitadas por quien realiza el pedido. &
+    		Bajo. Su interés se relaciona con la calidad y conformidad del producto recibido. &
+    		Baja. Su participación dependerá de la disponibilidad y autorización del cliente. \\
+    		
+    		PI-08 &
+    		Personas que realizan pedidos por recomendación &
+    		Conocer los productos disponibles, sus precios y las condiciones para realizar encargos personalizados. &
+    		Bajo. Pueden influir indirectamente en la demanda y crecimiento del negocio. &
+    		Media. Su participación se podrá consultar mediante la propietaria. \\
+    		
+    	\end{xltabular}
+    }
+    
+    \subsection{Matriz poder--interés}
+    	
+    	\begin{figure}[!htbp]
+    		\centering
+    		\figuraopcional{matriz_poder_interes.png}{0.85\textwidth}{Exportar la matriz poder--interés desde modelos/}
+    		\caption{Matriz poder--interés de las partes interesadas.}
+    		\label{fig:poder-interes}
+    	\end{figure}
+    	
+    	La Figura~\ref{fig:poder-interes} ubica a las ocho partes interesadas según su nivel de poder o influencia sobre el proyecto y su grado de interés en los resultados del sistema:
+    	
+    	\begin{itemize}
+    		\item \textbf{Gestionar de cerca (Alto poder / Alto interés):} Se ubica la \textbf{Propietaria (PI-01)}, porque será la única usuaria operativa de la aplicación web, conoce los procesos del establecimiento y tiene la autoridad para aprobar o ajustar los requisitos funcionales.
+    		\item \textbf{Mantener satisfechos (Alto poder / Bajo interés):} No se identifican partes interesadas en este cuadrante, ya que las decisiones relacionadas con el sistema se encuentran centralizadas en la propietaria, quien además presenta un alto interés en sus resultados.
+    		\item \textbf{Mantener informados (Bajo poder / Alto interés):} Se ubican los \textbf{Clientes frecuentes (PI-02)}, debido a que tienen interés en recibir sus pedidos conforme a lo solicitado y dentro de los tiempos acordados, aunque no tienen poder de decisión sobre el sistema.
+    		\item \textbf{Monitorear (Bajo poder / Bajo interés):} Se ubican los \textbf{Clientes de una sola vez (PI-03)}, el \textbf{Personal de entrega / Cooperativa de encomiendas (PI-04)}, el \textbf{Familiar colaborador (PI-05)}, el \textbf{Personal de librerías locales (PI-06)}, los \textbf{Destinatarios de regalos (PI-07)} y las \textbf{Personas que piden por recomendación (PI-08)}. Su participación es indirecta y no intervienen en las decisiones ni en la operación de la aplicación web. Sus necesidades y actividades se considerarán mediante la información proporcionada por la propietaria y las actividades de elicitación previstas.
+    	\end{itemize}
+    	
 	\subsection{Estrategia de participación}
 	
 	La Tabla~\ref{tab:estrategia} define la estrategia de participación de cada parte interesada según su cuadrante en la matriz.
@@ -413,10 +411,10 @@ WhatsApp y las redes sociales se consideran canales de comunicación, no partes 
 			PI-04 & Monitorear (Bajo poder / Bajo interés) & Identificación de los datos requeridos para el despacho y del mecanismo de confirmación de entrega, mediante consulta a la propietaria. & Durante la sesión de observación no participante y la entrevista a profundidad. \\
 			
 			PI-05 & Monitorear (Bajo poder / Bajo interés) & Delimitación de responsabilidades en la elaboración artesanal para confirmar su exclusión como usuario del sistema. & Integrado en la entrevista a profundidad con la propietaria. \\
-		PI-06 & Monitorear (Bajo poder / Bajo interés) & Consulta a la propietaria sobre la adquisición de materiales. & Integrado en la entrevista a profundidad con la propietaria. \\
-PI-07 & Monitorear (Bajo poder / Bajo interés) & Consulta a la propietaria sobre la conformidad de los regalos entregados. & Integrado en la entrevista a profundidad con la propietaria. \\
-PI-08 & Monitorear (Bajo poder / Bajo interés) & Consulta a la propietaria sobre los pedidos por recomendación. & Integrado en la entrevista a profundidad con la propietaria. \\
-\end{xltabular}
+    		PI-06 & Monitorear (Bajo poder / Bajo interés) & Consulta a la propietaria sobre la adquisición de materiales. & Integrado en la entrevista a profundidad con la propietaria. \\
+            PI-07 & Monitorear (Bajo poder / Bajo interés) & Consulta a la propietaria sobre la conformidad de los regalos entregados. & Integrado en la entrevista a profundidad con la propietaria. \\
+            PI-08 & Monitorear (Bajo poder / Bajo interés) & Consulta a la propietaria sobre los pedidos por recomendación. & Integrado en la entrevista a profundidad con la propietaria. \\
+            \end{xltabular}
 	}
 	
 	% 5. Contexto del sistema
