@@ -74,6 +74,7 @@ TA-PFC-02/
 │   ├── casos_uso_Artifex.mdj
 │   └── matriz_poder_interes.drawio
 ├── main.tex
+├── main.pdf
 ├── referencias.bib
 └── README.md
 ```
